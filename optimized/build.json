@@ -25,9 +25,9 @@
         "/home/toby/dev/ftlc-goose/optimized/objects/goose_frontend.o"
       ],
       "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
+      "action": "built",
       "returncode": 0,
-      "seconds": 0.02614400302991271,
+      "seconds": 100.42613589810207,
       "outputSha256": "b88c6dfce43508f344eb4ca4d345261cc545860e0ca83c8cc8031461aa22fd40"
     },
     {
@@ -47,9 +47,9 @@
         "/home/toby/dev/ftlc-goose/optimized/objects/process.o"
       ],
       "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
+      "action": "built",
       "returncode": 0,
-      "seconds": 0.013648162130266428,
+      "seconds": 1.6511797627899796,
       "outputSha256": "34ae2a4d15e10f5650281689a31100b9205b06055a4a2c1d8375493fa1affd31"
     },
     {
@@ -69,9 +69,9 @@
         "/home/toby/dev/ftlc-goose/optimized/objects/progress.o"
       ],
       "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
+      "action": "built",
       "returncode": 0,
-      "seconds": 0.013531703036278486,
+      "seconds": 1.5389111309777945,
       "outputSha256": "124a0a19f46993c611847c65e9b402087a67fa1f443d6f3a09b5084c88189b53"
     },
     {
@@ -91,9 +91,9 @@
         "/home/toby/dev/ftlc-goose/optimized/objects/version.o"
       ],
       "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
+      "action": "built",
       "returncode": 0,
-      "seconds": 0.006331270094960928,
+      "seconds": 0.0403979211114347,
       "outputSha256": "30b71ebe6b56b20528d56a3852d4de8e9ffbf9fbc063cbe9a608e3f5cbf317f1"
     },
     {
@@ -109,9 +109,9 @@
         "/home/toby/dev/ftlc-goose/optimized/objects/stack_init.o"
       ],
       "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
+      "action": "built",
       "returncode": 0,
-      "seconds": 0.006290358025580645,
+      "seconds": 0.05151396500878036,
       "outputSha256": "dc1a88b68e703bf68907d0f78988506cc9b4a424b69068c21a3a27748ef2d70b"
     },
     {
@@ -128,9 +128,9 @@
         "/home/toby/dev/ftlc-goose/optimized/objects/shaderc.o"
       ],
       "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
+      "action": "built",
       "returncode": 0,
-      "seconds": 0.007551304996013641,
+      "seconds": 5.62928299093619,
       "outputSha256": "449e3de4e4e8529eb910be78d0bfc63ce3dff3394f99cdb8a114616ff92d053e"
     },
     {
@@ -148,9 +148,9 @@
         "/home/toby/dev/ftlc-goose/optimized/objects/compiler_api.o"
       ],
       "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
+      "action": "built",
       "returncode": 0,
-      "seconds": 0.008534534834325314,
+      "seconds": 1.6735469419509172,
       "outputSha256": "f4a295979b08e14aa5a1e6eaee3ac002c81f61ccca312145ca48cb21d45d44d6"
     },
     {
@@ -170,7 +170,7 @@
       "cwd": "/home/toby/dev/ftlc-goose",
       "action": "built",
       "returncode": 0,
-      "seconds": 0.6767692670691758,
+      "seconds": 0.8393878629431129,
       "outputSha256": "720839fabc3949dcd23e5e79cbeb21143ba15f3e7dbf65446c5f48a96ff0bea9"
     },
     {
@@ -191,9 +191,9 @@
         "/home/toby/dev/ftlc-goose/optimized/objects/ftlc_memory.o"
       ],
       "cwd": "/home/toby/dev/ftlc-goose/backend",
-      "action": "reused",
+      "action": "built",
       "returncode": 0,
-      "seconds": 0.12744894507341087,
+      "seconds": 441.8379064030014,
       "outputSha256": "e09f1ec9f03e2596a668401b55fa881a6f3477d300894b65e7dca4ed2b600ed0"
     },
     {
@@ -220,150 +220,23 @@
       "cwd": "/home/toby/dev/ftlc-goose",
       "action": "built",
       "returncode": 0,
-      "seconds": 0.5714596121106297,
+      "seconds": 0.7172915928531438,
       "outputSha256": "2b1afef66d52470fa4fc5c654098fccebd88cbce8a49a087b67142d41f0fd7f1"
-    },
-    {
-      "stage": "gandr-frontend",
-      "command": [
-        "/home/toby/dev/ftlc-goose/bootstrap-gcc14/root/usr/bin/x86_64-linux-gnu-gcc-14",
-        "-O2",
-        "-g0",
-        "-ffunction-sections",
-        "-fdata-sections",
-        "-Dgoose_init=ftlc_gandr_init",
-        "-Dgoose_exit=ftlc_gandr_exit",
-        "-c",
-        "/home/toby/dev/ftlc-goose/extensions/gandr/compiler/gandr_frontend.c",
-        "-o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/gandr_frontend.o"
-      ],
-      "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
-      "returncode": 0,
-      "seconds": 0.01875500800088048,
-      "outputSha256": "c3bfb1e80b4bd7b0e2254ae970cc41025cfd1cd6834c83827a36717dc6872f6d"
-    },
-    {
-      "stage": "lsp_native",
-      "command": [
-        "/home/toby/dev/ftlc-goose/bootstrap-gcc14/root/usr/bin/x86_64-linux-gnu-gcc-14",
-        "-O2",
-        "-g0",
-        "-c",
-        "/home/toby/dev/gandr/packages/compiler/lsp_native.c",
-        "-o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/lsp_native.o"
-      ],
-      "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
-      "returncode": 0,
-      "seconds": 0.003772753058001399,
-      "outputSha256": "39655ae717da555f23b9352e656eb3fb06943a6f303a57eba5ddb51aa674ae7e"
-    },
-    {
-      "stage": "service_native",
-      "command": [
-        "/home/toby/dev/ftlc-goose/bootstrap-gcc14/root/usr/bin/x86_64-linux-gnu-gcc-14",
-        "-O2",
-        "-g0",
-        "-c",
-        "/home/toby/dev/gandr/packages/compiler/service_native.c",
-        "-o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/service_native.o"
-      ],
-      "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
-      "returncode": 0,
-      "seconds": 0.00349142006598413,
-      "outputSha256": "b16b5bfb473704f1637474763a6a5bd3498e301ea2a46ee077863bd8774bfe50"
-    },
-    {
-      "stage": "gandr-extension",
-      "command": [
-        "/home/toby/dev/ftlc-goose/bootstrap-gcc14/root/usr/bin/x86_64-linux-gnu-g++-14",
-        "-std=c++20",
-        "-O2",
-        "-g0",
-        "-I/home/toby/dev/ftlc-goose",
-        "-c",
-        "/home/toby/dev/ftlc-goose/extensions/gandr/extension.cpp",
-        "-o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/extension.o"
-      ],
-      "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
-      "returncode": 0,
-      "seconds": 0.008967605885118246,
-      "outputSha256": "08f712883eeeee5b09fc7699942b68e90e21dff4bb0587c9652b58263e44d653"
-    },
-    {
-      "stage": "gandr-resources",
-      "command": [
-        "/home/toby/dev/ftlc-goose/bootstrap-gcc14/root/usr/bin/x86_64-linux-gnu-g++-14",
-        "-std=c++20",
-        "-O2",
-        "-g0",
-        "-I/home/toby/dev/ftlc-goose",
-        "-c",
-        "/home/toby/dev/ftlc-goose/extensions/gandr/resources.cpp",
-        "-o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/resources.o"
-      ],
-      "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
-      "returncode": 0,
-      "seconds": 0.015814210986718535,
-      "outputSha256": "0467b6d3b5cca50b52b65d5f391cb318e6182a35aba7d4d4b72a01bfc9f7a3ff"
-    },
-    {
-      "stage": "link-gandr-native",
-      "command": [
-        "/home/toby/dev/ftlc-goose/bootstrap-gcc14/root/usr/bin/x86_64-linux-gnu-g++-14",
-        "-static",
-        "-Wl,--gc-sections",
-        "-o",
-        "/home/toby/dev/ftlc-goose/optimized/gandr-native",
-        "/home/toby/dev/ftlc-goose/optimized/objects/compiler_api.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/goose_frontend.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/process.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/progress.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/version.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/stack_init.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/shaderc.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/ftlc_memory.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/extension.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/gandr_frontend.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/lsp_native.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/service_native.o",
-        "/home/toby/dev/ftlc-goose/optimized/objects/resources.o",
-        "-pthread",
-        "-ldl",
-        "-lm"
-      ],
-      "cwd": "/home/toby/dev/ftlc-goose",
-      "action": "reused",
-      "returncode": 0,
-      "seconds": 0.10552694811485708,
-      "outputSha256": "bd5eaed6a8e2fb11b53357652c5df1938daf5a47aef7692e82ecfdaf325a3295"
     }
   ],
   "incremental": true,
   "force": false,
   "baselineBinaries": {
-    "goose": "b51230e0e4f0a6d6e98f5c1d379ad15ea335d16cb36f9595b91e553d4c9f4330",
-    "gandr": "933fe1059ff8a774155c8ab9f8c376b8b66406dbf5fb149583bb504ac913b12c"
+    "goose": "b51230e0e4f0a6d6e98f5c1d379ad15ea335d16cb36f9595b91e553d4c9f4330"
   },
   "compilerSha256": {
-    "goose": "2b1afef66d52470fa4fc5c654098fccebd88cbce8a49a087b67142d41f0fd7f1",
-    "gandr": "bd5eaed6a8e2fb11b53357652c5df1938daf5a47aef7692e82ecfdaf325a3295"
+    "goose": "2b1afef66d52470fa4fc5c654098fccebd88cbce8a49a087b67142d41f0fd7f1"
   },
   "compilerBytes": {
-    "goose": 38730632,
-    "gandr": 45686184
+    "goose": 38730632
   },
   "counts": {
-    "built": 2,
-    "reused": 14
+    "built": 10,
+    "reused": 0
   }
 }

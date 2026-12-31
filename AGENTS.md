@@ -38,3 +38,11 @@ validation step. Keep source/header/tool/flag/output identities and atomic
 publication; preserve prior binaries on failure. Focused proof is recorded in
 optimized/qualification-incremental.json. Current FTLC -c objects serialize
 source units and reparse at link time; do not describe them as cached parsed IR.
+
+
+Framework-specific adapters are maintained by consuming projects. The generic
+bootstrap must work without a Gandr checkout; Gandr's maintained adapter is
+in its own packages/cli/ftlc/gandr directory. Preserve historical measurements
+and the separately archived old prototype. core_manifest.py exports verified
+retained native core objects for explicit consumer builds; it does not fetch
+sources, rebuild the core or rewrite its compiler receipts.

@@ -54,7 +54,7 @@
     "/home/toby/dev/ftlc-goose/bootstrap-gcc14/root/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginT.o": "3577257263705d3d4d1e30deacda240183a695a25ff59247f4159df90028f03a",
     "/home/toby/dev/ftlc-goose/bootstrap-gcc14/root/usr/lib/gcc/x86_64-linux-gnu/14/crtend.o": "24bb03cb56112c08b11ed5ec9f2c7b24d17f895dde525f048f91498536f8dc3e",
     "/usr/lib/x86_64-linux-gnu/crtn.o": "a2266079f95b84ccc2162ebbf279bcd78858a748aa1882e0bdb912316c76a58f",
-    "/home/toby/dev/ftlc-goose/build_optimized.py": "b9f47e77442120146c2edf784b617842a50a7545481d42792d3b34fe4c064fc3",
+    "/home/toby/dev/ftlc-goose/build_optimized.py": "a0921be0b68180c056621654917706edcd1a5fe2643b82256a224ffabb7cfd4d",
     "/home/toby/dev/ftlc-goose/bootstrap-gcc14/root/usr/bin/x86_64-linux-gnu-g++-14": "114052636e77b769a4a89fa1f0215f0eb68c21090a4920853fe8e43dc0881cb0"
   },
   "dependencies": [],

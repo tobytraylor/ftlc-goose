@@ -4,13 +4,14 @@ One Linux x86-64 executable contains the source-built Goose frontend/C generator
 and FTLC native backend. No separate C compiler, Goose installation, Python or
 Node is needed to use this executable for the qualified standalone path.
 This repository is a source-readiness checkpoint for the standalone pipeline.
-A Gandr native-server extension now passes a focused proof; this is not a
-production toolchain replacement.
+The reusable pipeline is framework-neutral. Gandr's native-server adapter is
+maintained in the Gandr repository and consumes this project as its compiler
+core; this repository does not own a Gandr implementation.
 
 FTLC-Goose was developed as part of building [Gandr](https://github.com/tobytraylor/gandr),
 specifically its experimental Gandr → Goose → C → FTLC native compiler pipeline.
 The reusable Goose/FTLC stages live here, while the
-[Gandr extension](extensions/gandr/README.md) builds on them.
+[Gandr FTLC adapter](https://github.com/tobytraylor/gandr/tree/main/packages/cli/ftlc/gandr) builds on them.
 
 ## Use
 
@@ -84,8 +85,8 @@ FTLC -c objects currently serialize source units and reparse them at link time;
 they are not a shortcut around stable dependency parsing.
 
 The standalone entry does not provide browser Wasm, arbitrary native-package
-builds or JIT. The separate [Gandr extension](extensions/gandr/README.md) now
-qualifies one synchronous GSX application and its source-built core server
+builds or JIT. The separate Gandr repository now qualifies one synchronous GSX
+application and its source-built core server
 (libuv, Brotli, gzip/HTTP deflate); SQLite has a separate compatibility control,
 not bundled database integration. FTLC cannot consume conventional
 GCC/Clang objects/shared libraries; C dependency source and FTLC compatibility
@@ -107,8 +108,9 @@ accepts that C plus explicit native C source inputs/flags; `RunWithOutput` owns
 the isolated worker and publish-on-success output. See the header for ownership
 and signatures. Neither source overlays nor memory handoff imply a sandbox.
 
-The Gandr extension adds its source-built frontend and versioned framework/C
-source resources; it does not duplicate the Goose/FTLC implementation.
+Gandr adds its source-built frontend adapter and versioned framework/C source
+resources in its own repository; it does not duplicate the Goose/FTLC
+implementation.
 
 ## Checkpoint: native input identity and cache reuse
 
@@ -168,8 +170,9 @@ measured follow-up candidates; no runtime/module split was started.
 
 ## Optimized compiler build
 
-The -O2 experiment is complete. Use `optimized/ftlc-goose` for Goose and
-`optimized/gandr-native` for GSX/native server compilation. Baseline binaries
+The -O2 experiment is complete. Use `optimized/ftlc-goose` for Goose. The
+Gandr repository's adapter links against this optimized core for GSX/native
+server compilation. Baseline binaries
 and objects remain at their original paths for comparison. To explicitly
 rebuild all optimized compiler objects and links:
 
@@ -224,3 +227,28 @@ stages; a driver content edit with restored mtime rebuilds only its object and
 link; failure preserves working outputs. Restored source reproduces the exact
 previous qualified compiler hashes. Evidence: optimized/qualification-incremental.json.
 This is contributor reuse, not a newly measured application-build speedup.
+
+
+## Reuse the native core from another project
+
+Build the generic core with `python3 build_optimized.py`. An embedding consumer
+can export its checked retained link inputs with:
+
+```sh
+python3 core_manifest.py --output /path/to/consumer/build/core.json
+```
+
+The manifest identifies the embedding API header, shared objects, linker and
+flags, and verifies recorded compiler sources, headers, tools, support
+libraries and outputs. It excludes the standalone CLI entry object. Exporting
+retained inputs does not rebuild the compiler or rewrite bootstrap receipts;
+the historical orchestration script identity is recorded separately from
+compiled code inputs. A source/input mismatch requires a fresh core bootstrap.
+Framework-specific frontend adapters, resource bundles and build/check recipes
+belong to the consuming project.
+
+The former Gandr extension working directory and its research/evidence are
+archived outside this repository at
+`/home/toby/dev/gandr-research/ftlc-integration-history/dec31-original-extension`.
+Historical reports retain their original paths; normal core builds do not
+read the archived extension or require a Gandr checkout.

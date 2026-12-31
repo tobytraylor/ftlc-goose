@@ -73,7 +73,7 @@ def main():
     logs.mkdir(parents=True)
     report={'status':'building','optimization':'-O2','targetApplicationFlagsUnchanged':'-O3 -march=x86-64',
             'checksRemoved':False,'LTO':False,'fastMath':False,'commands':[],'incremental':True,'force':args.force,
-            'baselineBinaries':{'goose':sha(ROOT/'ftlc-goose'),'gandr':sha(ROOT/'extensions/gandr/gandr-native')}}
+            'baselineBinaries':{'goose':sha(ROOT/'ftlc-goose')}}
     def save():atomic_json(logs/'build.json',report)
     def run(label,command,inputs,cwd=ROOT):
         command=[str(x) for x in command];cwd=Path(cwd).resolve()
@@ -146,19 +146,8 @@ def main():
         run('link-'+name,[CXX,'-static','-Wl,--gc-sections','-o',OUT/name,*inputs,'-pthread','-ldl','-lm'],[*inputs,*support])
     link('ftlc-goose',[objects/'driver.o',*shared])
 
-    ext=ROOT/'extensions/gandr'
-    run('gandr-frontend',[CC,'-O2','-g0','-ffunction-sections','-fdata-sections',
-        '-Dgoose_init=ftlc_gandr_init','-Dgoose_exit=ftlc_gandr_exit','-c',ext/'compiler/gandr_frontend.c',
-        '-o',objects/'gandr_frontend.o'],[ext/'compiler/gandr_frontend.c'])
-    for name in ['lsp_native','service_native']:
-        run(name,[CC,'-O2','-g0','-c',Path('/home/toby/dev/gandr/packages/compiler')/(name+'.c'),'-o',objects/(name+'.o')],
-            [Path('/home/toby/dev/gandr/packages/compiler')/(name+'.c')])
-    for name in ['extension','resources']:
-        run('gandr-'+name,[CXX,'-std=c++20','-O2','-g0','-I'+str(ROOT),'-c',ext/(name+'.cpp'),'-o',objects/(name+'.o')],
-            [ext/(name+'.cpp'),ROOT/'compiler_api.h',ext/'resources.h',*([ext/'resource_data.h'] if name=='resources' else [])])
-    link('gandr-native',[*shared,*[objects/(n+'.o') for n in ['extension','gandr_frontend','lsp_native','service_native','resources']]])
-    report.update(status='passed',compilerSha256={'goose':sha(OUT/'ftlc-goose'),'gandr':sha(OUT/'gandr-native')},
-                  compilerBytes={n:(OUT/f).stat().st_size for n,f in [('goose','ftlc-goose'),('gandr','gandr-native')]})
+    report.update(status='passed',compilerSha256={'goose':sha(OUT/'ftlc-goose')},
+                  compilerBytes={'goose':(OUT/'ftlc-goose').stat().st_size})
     report['counts']={action:sum(row['action']==action for row in report['commands']) for action in ['built','reused']}
     save();atomic_json(OUT/'build.json',report)
     print('Optimized compilers ready; baseline unchanged:',OUT,report['counts'])

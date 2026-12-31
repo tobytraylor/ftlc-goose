@@ -26,15 +26,6 @@ checkpoints/
 optimized/objects/
 optimized/ftlc-goose
 optimized/gandr-native
-extensions/gandr/proof-*/
-extensions/gandr/fixtures/assets/*.wasm
-extensions/gandr/fixtures/assets/server
-extensions/gandr/gandr-native
-extensions/gandr/*.o
-extensions/gandr/compiler/*.o
-extensions/gandr/compiler/*.log
-extensions/gandr/*.log
-extensions/gandr/*-build.log
 
 # Downloaded archives and generated resource blobs
 *.tar.gz
@@ -54,9 +45,6 @@ qualification-memory.json
 backend/command.json
 backend/source-changes-cache.json
 backend/source-changes-cache.diff
-extensions/gandr/*-command.json
-extensions/gandr/*-link.json
-extensions/gandr/*-link-command.json
 
 # Editor and OS files
 .DS_Store
@@ -82,4 +70,3 @@ upstream/goose-2026.6/vscode/*.vsix
 *.vsix
 optimized/logs/
 optimized/*.log
-extensions/gandr/fixtures/server
