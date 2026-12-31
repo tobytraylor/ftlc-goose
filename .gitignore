@@ -1,0 +1,85 @@
+# Local compiler outputs and native objects
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+ftlc-goose
+goose-native
+link.log
+memory-link.log
+build.log
+*-build.log
+*-compile.log
+*-link.log
+*-check.log
+*-attempt*.log
+
+# Local build, cache, and proof payloads
+__pycache__/
+build-logs/
+bootstrap-gcc14/
+proof/
+proof-memory/
+proof-cache/
+checkpoints/
+optimized/objects/
+optimized/ftlc-goose
+optimized/gandr-native
+extensions/gandr/proof-*/
+extensions/gandr/fixtures/assets/*.wasm
+extensions/gandr/fixtures/assets/server
+extensions/gandr/gandr-native
+extensions/gandr/*.o
+extensions/gandr/compiler/*.o
+extensions/gandr/compiler/*.log
+extensions/gandr/*.log
+extensions/gandr/*-build.log
+
+# Downloaded archives and generated resource blobs
+*.tar.gz
+*.tar.xz
+*.zip
+backend/gen/
+frontend/*.o
+frontend/*-build.log
+frontend/build-*.log
+
+# Local tool/link metadata and generated cache state
+link-command.json
+memory-link-command.json
+relocation.json
+qualification-cache.json
+qualification-memory.json
+backend/command.json
+backend/source-changes-cache.json
+backend/source-changes-cache.diff
+extensions/gandr/*-command.json
+extensions/gandr/*-link.json
+extensions/gandr/*-link-command.json
+
+# Editor and OS files
+.DS_Store
+.vscode/
+
+# Benchmark runs contain reproducible reports alongside large generated trees.
+# Keep the report/README sources, not the run payloads or compiler caches.
+benchmarks/**/runs/
+benchmarks/**/bootstrap-home/
+benchmarks/**/goose-home/
+benchmarks/**/native-cache/
+benchmarks/**/build/
+benchmarks/**/artifacts/
+benchmarks/**/*.log
+benchmarks/**/*.c
+benchmarks/**/*.cc
+benchmarks/**/*.wasm
+benchmarks/**/*.server
+
+# Generated qualification payloads and packaged editor binaries.
+optimized/checks/
+upstream/goose-2026.6/vscode/*.vsix
+*.vsix
+optimized/logs/
+optimized/*.log
+extensions/gandr/fixtures/server

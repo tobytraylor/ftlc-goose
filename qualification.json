@@ -1,0 +1,73 @@
+{
+  "valid-build": {
+    "command": [
+      "/home/toby/dev/ftlc-goose/proof-memory/ftlc-goose",
+      "build",
+      "valid.goose",
+      "-o",
+      "program"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "ftlc-goose: memory handoff, 264926 C bytes, 1 builtin modules, one worker\n"
+  },
+  "valid-run": {
+    "command": [
+      "/home/toby/dev/ftlc-goose/proof-memory/program"
+    ],
+    "returncode": 0,
+    "stdout": "total=55 first=1 count=5\n",
+    "stderr": ""
+  },
+  "invalid-build": {
+    "command": [
+      "/home/toby/dev/ftlc-goose/proof-memory/ftlc-goose",
+      "build",
+      "invalid.goose",
+      "-o",
+      "program"
+    ],
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "/home/toby/dev/ftlc-goose/proof-memory/invalid.goose:5: error: returning a reference rooted in local, which dies with this function (\u00a79.2)\n    return local;\n    ^~~~~~~~~~~~\n  in fn invalid() instantiated from /home/toby/dev/ftlc-goose/proof-memory/invalid.goose:7\n  in fn main() instantiated from /home/toby/dev/ftlc-goose/proof-memory/invalid.goose:7\n"
+  },
+  "status": "passed",
+  "compilerBytes": 73353720,
+  "compilerSha256": "38c7646dfc6a1513b3ac94ab6ef6697e860c34f7404ba4b6f72e0187bef8b9a1",
+  "programBytes": 51776,
+  "programSha256": "1dbfc91cc2c41f5f5b6a61a34ae1f8820f83e414c8d5ea1bcec4c07421655e58",
+  "environment": {
+    "PATH": "/no-external-tools",
+    "HOME": "/home/toby/dev/ftlc-goose/proof-memory",
+    "LC_ALL": "C",
+    "FTLC_GOOSE_TRACE": "1"
+  },
+  "outputPreservedOnRejection": true,
+  "generatedCFile": false,
+  "stdlibExtracted": false,
+  "workersPerRequest": 1,
+  "gooseSourceArchiveSha256": "310b99af2f80c3ec87417c8e3141dd89735492a56730366a0dee119d2910f0e9",
+  "ftlcBaselineCommit": "48c7655ab593d9dcc4db158b709341d89e688f54",
+  "gitInitialized": false,
+  "embeddedCompilerExecutables": false,
+  "sourceLinked": true,
+  "compilerRuntimeBuild": "unoptimized bootstrap objects; no speed benchmark",
+  "scope": "Linux x86-64 native-only; Gandr/Wasm/server/optional-native-package compatibility open",
+  "backendSourceChanges": [
+    {
+      "file": "driver/main.cpp",
+      "before": "cd0c8921051f891355b79bf1537a57cc456899ca844ed8a49638fbb95f86e3aa",
+      "after": "8dbcb21756e16e75785111b1601b276f163610c7070301c79ead0c2cfd02ecca"
+    },
+    {
+      "file": "front/include_expand.cpp",
+      "before": "2cd2ce73c403ada80051dcaba90f9fcde5a08e9e890516b53aee46ceb274c353",
+      "after": "83c4396cde490976f2c9ccae494e63baab0656c7cd2f8492342239664cabe40b"
+    },
+    {
+      "file": "front/preprocess.cpp",
+      "before": "56030ffc7d65eacd07cebc01a499686911d10f7cf53c7524df54ca13fbd908e0",
+      "after": "5ab9e67e5305e57c564e1d4b6b29c78bce418c7a6144e66922be9300c8fcd862"
+    }
+  ]
+}

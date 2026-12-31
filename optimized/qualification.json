@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "report": "benchmarks/native-build/runs/20261229T072348.611890Z/report.json",
+  "reportSha256": "bc40e4a9e160ed35cf9675fc82834f2cbeda766a9203974224634151b69772ae",
+  "comparison": "benchmarks/native-build/runs/20261229T072348.611890Z/comparison.json",
+  "comparisonSha256": "c77c5b33a30b659a17e9f89e73ad74701fd80e10f22965a5eac182b1e2ec33f1",
+  "compilerSha256": {
+    "goose": "2b1afef66d52470fa4fc5c654098fccebd88cbce8a49a087b67142d41f0fd7f1",
+    "gandr": "bd5eaed6a8e2fb11b53357652c5df1938daf5a47aef7692e82ecfdaf325a3295"
+  },
+  "retainedCompilers": {
+    "goose": "benchmarks/native-build/runs/20261229T072348.611890Z/compilers/goose",
+    "gandr": "benchmarks/native-build/runs/20261229T072348.611890Z/compilers/gandr"
+  },
+  "buildManifestSha256": "c5448e13b5cadc7c808e1858137574e051fdebd0f8c8d4f5a95e4a7297ee11bd",
+  "runnerSha256": "682750631d5d4c83d04223ba3926eb4162dcc53704c03ad81266034b49e55f72",
+  "buildScriptSha256": "c28812cdedbc9f1f7c7201e090bf94cf4f562bb07f50f1a49726e25252201ac1",
+  "cacheCheckRunnerSha256": "bc1cd284af88557af62327820df297b1db5388492a8cf98eace1ca574498cb78"
+}

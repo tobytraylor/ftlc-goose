@@ -1,0 +1,30 @@
+{
+  "formatterCanonicalSources": [
+    {
+      "path": "tools/format.goose",
+      "sha256": "4e92ff7be65bff05ec24de844fefdfe945d51a1623f74d019ccb21773cfa6c89"
+    },
+    {
+      "path": "packages/formatting/formatter.goose",
+      "sha256": "59f3e71893c6a347294c3fe522dbbed8587103f10ebfd68b83ca951c7d045800"
+    },
+    {
+      "path": "packages/compiler/common.goose",
+      "sha256": "b400b838b1cf5a897916b3ea616e20cce093c00e054457404d3dee4711c9257a"
+    },
+    {
+      "path": "packages/runtime/tasks/third_party/goose_text/text.goose",
+      "sha256": "5e35ca269c168ca9bc951c774ba43ccc2b642206ab69e1662312ca8351a28aea"
+    },
+    {
+      "path": "packages/runtime/tasks/third_party/goose_text/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ],
+  "serverAppSha256": "f9e514551cbb05484d928902f346feae2c58616b5d705c408e36fc8b165676c9",
+  "scope": "Copied source fixtures only; no canonical source edits; native-only measurement"
+}

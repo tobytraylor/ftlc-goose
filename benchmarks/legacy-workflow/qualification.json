@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "report": "/home/toby/dev/ftlc-goose/benchmarks/legacy-workflow/runs/20261229T075036.190158Z/report.json",
+  "reportSha256": "b7a9f268fccd5a01ba296bf5a661e4ee159b276c751ef7619079fe0f6c31a60d",
+  "runnerSha256": "da20e8e470c48d738620b04685e5de7d1236f5af52de1032bbc4316d209b107b",
+  "tools": {
+    "/home/toby/dev/gandr/.tools/goose-v2026.6-linux-x64/goose": "cd1e768d7ebc2c3ccac7e636a88f3946912de596240028be25c4637275487ade",
+    "/home/toby/dev/gandr/build/gsxc": "156051456b13cad54f5582bbee1d4fb9b65cead480c50a7a31c7462a75783f01",
+    "/home/toby/dev/ftlc-goose/benchmarks/legacy-workflow/native-stage": "b90385beda3a69797316e472fc861c083ef33f702905098ce3ba587082ef36fe",
+    "/home/toby/dev/ftlc-goose/benchmarks/legacy-workflow/native_stage.goose": "635655113672e2731962bdadd98055fbc22c71124e81f337e86f13353b6ee3d9",
+    "/home/toby/dev/ftlc-goose/benchmarks/legacy-workflow/gcc-matched": "fdce3ec805ca965455b30afd5846b7748d8e45eac48c7f0bc581e24dfb12ac0f",
+    "/home/toby/dev/ftlc-goose/optimized/ftlc-goose": "2b1afef66d52470fa4fc5c654098fccebd88cbce8a49a087b67142d41f0fd7f1",
+    "/home/toby/dev/ftlc-goose/optimized/gandr-native": "bd5eaed6a8e2fb11b53357652c5df1938daf5a47aef7692e82ecfdaf325a3295"
+  },
+  "sourceSha256": {
+    "packages/cli/gandr.goose": "7fb59dcb057ae8c5366afbba2da780aec9bc6185b031c24657777f61b57d7dd3",
+    "packages/server/application.goose": "1c4adc44d2ec5dd56e7cab716abc52cdb9900593b0afbd74cf883dc511ffa667",
+    "packages/server/application.build": "d5f120d9564063e6aebeab2f5e37ecb11e3febf68ebf7ba55450b4721827ed3a",
+    "packages/server/transport.c": "a3cc82f8271de33f2ccb14f739feab1a6c7eb9b733146b86b797a44016c0dd03",
+    "packages/server/native-files.txt": "0d134970231d30bcde20f09923fa593b36e852de0f77c5a379590009196c8a32",
+    "build/config/ports.goose": "aa50845c6dd2eeb43578843c0b12eb6025ef3f8b5a0b9eb132c2930cb9fd012a"
+  },
+  "ownedTestPortReleased": 5589
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "report": "/home/toby/dev/ftlc-goose/optimized/checks/incremental-bootstrap-20261229T081320Z/qualification.json",
+  "sha256": "0267d3b48be01b3033dd7d1264625cc936743a515cbd32562f1d7a88c7ef7ef4",
+  "compilerSha256": {
+    "goose": "2b1afef66d52470fa4fc5c654098fccebd88cbce8a49a087b67142d41f0fd7f1",
+    "gandr": "bd5eaed6a8e2fb11b53357652c5df1938daf5a47aef7692e82ecfdaf325a3295"
+  }
+}

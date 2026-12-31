@@ -1,0 +1,186 @@
+// Run adjacent requests through the real handler, without a reader thread or
+// background analysis between them. Keep the compiler's normal include order.
+#define main goose_original_main
+#include "../src/main.cpp"
+#undef main
+
+using namespace goose;
+
+static void Require(bool ok, const string &message) {
+    if (!ok) throw runtime_error(message);
+}
+
+static void Handle(Server &server, const string &method, const string &params, bool request = true) {
+    Message m;
+    m.method = method;
+    m.id = request ? "1" : "";
+    m.json = ParseJson("{\"params\":" + params + "}");
+    Require(server.Handle(m), "server stopped at " + method);
+}
+
+static string DocumentParams(const string &uri, const string &text, bool change = false) {
+    JsonOut j;
+    j.BeginObject();
+    j.Key("textDocument");
+    j.BeginObject();
+    j.Member("uri", uri);
+    j.Member("version", change ? 2 : 1);
+    if (!change) {
+        j.Member("languageId", "goose");
+        j.Member("text", text);
+    }
+    j.EndObject();
+    if (change) {
+        j.Key("contentChanges");
+        j.BeginArray();
+        j.BeginObject();
+        j.Member("text", text);
+        j.EndObject();
+        j.EndArray();
+    }
+    j.EndObject();
+    return j.s;
+}
+
+static string PosAt(const string &uri, int line, int ch) {
+    JsonOut j;
+    j.BeginObject();
+    j.Key("textDocument");
+    j.BeginObject();
+    j.Member("uri", uri);
+    j.EndObject();
+    j.Key("position");
+    j.BeginObject();
+    j.Member("line", line);
+    j.Member("character", ch);
+    j.EndObject();
+    j.EndObject();
+    return j.s;
+}
+
+static string Position(const string &uri, int line) {
+    return PosAt(uri, line, 3);
+}
+
+static string Item(Server &server, const string &uri, int line) {
+    JsonOut j;
+    Require(PrepareCallHierarchy(server.ws, ParseJson(Position(uri, line)), j), "cannot prepare item");
+    auto items = ParseJson(j.s);
+    Require(items.kind == Json::ARRAY && items.arr.size() == 1, "expected one item");
+    return "{\"item\":" + j.s.substr(1, j.s.size() - 2) + "}";
+}
+
+static bool Graph(Server &server, const string &caller, const string &a, const string &b, bool changed) {
+    auto calls = [&](const string &item, bool incoming, const string &name) {
+        JsonOut j;
+        auto params = ParseJson(item);
+        auto ok = incoming ? IncomingCalls(server.ws, params, j) : OutgoingCalls(server.ws, params, j);
+        Require(ok, "cannot resolve saved item");
+        auto result = ParseJson(j.s);
+        Require(result.kind == Json::ARRAY, "expected call array");
+        if (name.empty()) return result.arr.empty();
+        if (result.arr.size() != 1) return false;
+        auto fn = result.arr[0].Get(incoming ? "from" : "to");
+        return fn && JsonStr(fn->Get("name")) == name;
+    };
+    return calls(caller, false, changed ? "b" : "a") &&
+           calls(a, true, changed ? "" : "caller") &&
+           calls(b, true, changed ? "caller" : "");
+}
+
+int main(int argc, char **argv) {
+    try {
+        Require(argc == 3, "usage: goose_lsp_test STDLIB FIXTURE");
+        package_nofetch = true;
+        const auto uri = UriOfPath(CanonicalPath(argv[2]));
+        const string before = "fn a() -> i64 { 1 }\nfn b() -> i64 { 2 }\nfn caller() -> i64 { a() }\n";
+        const string after = "fn a() -> i64 { 1 }\nfn b() -> i64 { 2 }\nfn caller() -> i64 { b() }\n";
+        int failures = 0;
+        // Each query must settle on its own, including a newly added caller.
+        for (int first = 0; first < 3; first++) {
+            Server server(ExePath(argv[0]), argv[1]);
+            Handle(server, "initialize", "{\"capabilities\":{}}");
+            Handle(server, "textDocument/didOpen", DocumentParams(uri, before), false);
+            Handle(server, "textDocument/prepareCallHierarchy", Position(uri, 2));
+            auto caller = Item(server, uri, 2), a = Item(server, uri, 0), b = Item(server, uri, 1);
+            Require(Graph(server, caller, a, b, false), "initial graph is wrong");
+            auto root = server.ws.FindRoot(PathKey(argv[2]));
+            Require(root && root->analysis && !root->dirty, "initial analysis is absent or dirty");
+            Handle(server, "textDocument/didChange", DocumentParams(uri, after, true), false);
+            Require(root->dirty && root->analysis, "change did not retain dirty analysis");
+            const string method = first == 0 ? "callHierarchy/outgoingCalls" : "callHierarchy/incomingCalls";
+            Handle(server, method, first == 0 ? caller : first == 1 ? a : b);
+            if (!Graph(server, caller, a, b, true) || root->dirty) {
+                fprintf(stderr, "FAIL: stale graph after %s (%s)\n", method.c_str(),
+                        first == 0 ? "caller" : first == 1 ? "a" : "b");
+                failures++;
+            }
+            // The same saved items must also work after a document request.
+            Handle(server, "textDocument/prepareCallHierarchy", Position(uri, 2));
+            Require(Graph(server, caller, a, b, true) && !root->dirty, "settled graph is wrong");
+        }
+        // Alias uses, FunVal binder hover, multiline dot + generic slice UFCS completion.
+        {
+            Server server(ExePath(argv[0]), argv[1]);
+            Handle(server, "initialize", "{\"capabilities\":{}}");
+            const string src =
+                "import std;\n"
+                "type Score = i64;\n"
+                "struct Box { val: Score }\n"
+                "fn make_box(x: Score) -> Box { Box { val: x } }\n"
+                "fn apply<F>(x: i64) -> i64 { F(x) }\n"
+                "fn demo() {\n"
+                "    let y = apply(5) { v => v + 1 };\n"
+                "    var xs: i64[>..] = [3, 1, 2];\n"
+                "    let b = make_box(y)\n"
+                "        .val;\n"
+                "    xs.\n"
+                "}\n";
+            Handle(server, "textDocument/didOpen", DocumentParams(uri, src), false);
+            server.ws.Settle();
+
+            // Hover & definition & references & rename on `Score` use at line 2 col 18.
+            JsonOut hj;
+            Require(Hover(server.ws, ParseJson(PosAt(uri, 2, 18)), hj), "alias hover failed");
+            Require(hj.s.find("type Score = i64") != string::npos, "unexpected alias hover: " + hj.s);
+
+            JsonOut dj;
+            Require(Definition(server.ws, ParseJson(PosAt(uri, 3, 16)), dj), "alias def failed");
+            auto def = ParseJson(dj.s);
+            Require(JsonInt(def.Get("range")->Get("start")->Get("line")) == 1, "alias def line wrong");
+
+            JsonOut rj;
+            Require(References(server.ws, ParseJson("{\"context\":{\"includeDeclaration\":true}," +
+                                                    PosAt(uri, 2, 18).substr(1)), rj),
+                    "alias references failed");
+            Require(ParseJson(rj.s).arr.size() == 3, "expected 3 Score occurrences, got: " + rj.s);
+
+            JsonOut renj;
+            string renerr;
+            Require(Rename(server.ws, ParseJson("{\"newName\":\"Points\"," + PosAt(uri, 2, 18).substr(1)),
+                           renj, renerr),
+                    "alias rename failed: " + renerr);
+
+            // Hover on FunVal binder `v` at line 6 col 23 (`{ v => v + 1 }`).
+            JsonOut bhj;
+            Require(Hover(server.ws, ParseJson(PosAt(uri, 6, 23)), bhj), "binder hover failed");
+            Require(bhj.s.find("v: i64") != string::npos, "unexpected binder hover: " + bhj.s);
+
+            // Multiline `.` completion on `make_box(y)\n        .` at line 9 col 9.
+            JsonOut mcj;
+            Require(Completion(server.ws, ParseJson(PosAt(uri, 9, 9)), mcj), "multiline dot completion failed");
+            Require(mcj.s.find("\"label\":\"val\"") != string::npos, "missing Box.val in multiline dot: " + mcj.s);
+
+            // Generic slice UFCS completion on `xs.` at line 10 col 7 (`std::sort`, `std::reverse`).
+            JsonOut scj;
+            Require(Completion(server.ws, ParseJson(PosAt(uri, 10, 7)), scj), "slice UFCS completion failed");
+            Require(scj.s.find("\"label\":\"sort\"") != string::npos &&
+                    scj.s.find("\"label\":\"reverse\"") != string::npos,
+                    "missing generic slice UFCS methods on xs.: " + scj.s);
+        }
+        return failures ? 1 : 0;
+    } catch (const exception &e) {
+        fprintf(stderr, "lsp test failed: %s\n", e.what());
+        return 1;
+    }
+}

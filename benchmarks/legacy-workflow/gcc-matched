@@ -1,0 +1,10 @@
+#!/usr/bin/python3
+import json,os,sys,time
+from pathlib import Path
+args=sys.argv[1:]
+if '--version' not in args:
+    path=os.environ.get('GANDR_BENCH_CC_LOG')
+    if path:
+        with open(path,'a') as log:log.write(json.dumps({'args':args,'appended':['-O3','-g0','-march=x86-64']})+'\n')
+# Keep generated GS_DEBUG checks; match the FTLC target optimization level.
+os.execv('/usr/bin/gcc',['/usr/bin/gcc',*args,'-O3','-g0','-march=x86-64'])

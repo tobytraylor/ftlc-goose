@@ -1,0 +1,1410 @@
+{
+  "id": "4320a6bd929bf0ed2a8a96a0ed1a41399ef5d30df98e4b1c82f3427828cd553b",
+  "files": [
+    {
+      "path": "framework/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "framework/build/config/ports.goose",
+      "bytes": 275,
+      "sha256": "aa50845c6dd2eeb43578843c0b12eb6025ef3f8b5a0b9eb132c2930cb9fd012a"
+    },
+    {
+      "path": "framework/packages/runtime/collections/bookkeeping_checks.goose",
+      "bytes": 3974,
+      "sha256": "6d32603a62b3222d826c88a559408c5eecbf360cdf30271dd31c48e572ffb4be"
+    },
+    {
+      "path": "framework/packages/runtime/collections/checks-data.goose",
+      "bytes": 1512,
+      "sha256": "200a278ebedd724755c7358ba9b21cc66de97739b1cceff41bdaa1b843f8afb3"
+    },
+    {
+      "path": "framework/packages/runtime/collections/collections_runtime.goose",
+      "bytes": 8510,
+      "sha256": "2c1d1f69fc516b4e41bc6d2f8061fdc20ec616300c2ab24e41c06a24850d99cc"
+    },
+    {
+      "path": "framework/packages/runtime/collections/dirty-data.goose",
+      "bytes": 1823,
+      "sha256": "e81f6acb4d7ed490de45dcd33d8fce66d19e987e31f0e810b63d7dbdf4a3ac8c"
+    },
+    {
+      "path": "framework/packages/runtime/collections/invalidation-data.goose",
+      "bytes": 1056,
+      "sha256": "1e06018bab6d19dcc4d9756ce32489f03a9256ab04968457766bfdf7197e497e"
+    },
+    {
+      "path": "framework/packages/runtime/collections/removal-data.goose",
+      "bytes": 566,
+      "sha256": "5c677d8f81338ecf28a6c70da45f8aef058bdbbf55f4e5e85a45fd092e999444"
+    },
+    {
+      "path": "framework/packages/runtime/output/client.goose",
+      "bytes": 3857,
+      "sha256": "0575770fdc5bb09382d7bfb9a052caed2ddc756547f1507700f38f6fa7d0581e"
+    },
+    {
+      "path": "framework/packages/runtime/output/conformance.goose",
+      "bytes": 17840,
+      "sha256": "6648211e4f12ebb4e1bc043f2d771eb03b727a2786bb6c7a188cb191aafb9a08"
+    },
+    {
+      "path": "framework/packages/runtime/output/demo.goose",
+      "bytes": 6036,
+      "sha256": "fcf44914c5da3397b386295f24294eabeff0699cb7455da41ee0286b01c6f778"
+    },
+    {
+      "path": "framework/packages/runtime/output/http.goose",
+      "bytes": 1177,
+      "sha256": "dec9db6a2c64fddc10152ca5c47605e679cda6b0274117d5d3a68619648e849c"
+    },
+    {
+      "path": "framework/packages/runtime/output/keyed_membership.goose",
+      "bytes": 16599,
+      "sha256": "bd4b9df4f36a480781071fad70c533aacb2e4caa3cc9f1dfcde74e0b7cd28b89"
+    },
+    {
+      "path": "framework/packages/runtime/output/region_server.goose",
+      "bytes": 728,
+      "sha256": "0b078b0cff59098df7790ee096c06f4dc5342fd12441b411962a26e2e4454b6b"
+    },
+    {
+      "path": "framework/packages/runtime/output/regions.goose",
+      "bytes": 16392,
+      "sha256": "3b20a985b382a883eda93dec4f1b58736f50b94bd86bf08871a3fcfa412ad933"
+    },
+    {
+      "path": "framework/packages/runtime/output/renderer.goose",
+      "bytes": 10105,
+      "sha256": "244fdc12345c9f42fc6e20c338fddb62b03c5dfe2ca475659b0b3169832ed099"
+    },
+    {
+      "path": "framework/packages/runtime/streams/conformance.goose",
+      "bytes": 16750,
+      "sha256": "81760a0e33dee8ef87241a6e1c121ce88c64944dd99a820cd473aac11044fd49"
+    },
+    {
+      "path": "framework/packages/runtime/streams/demo.goose",
+      "bytes": 2197,
+      "sha256": "d33bc22a88dd996c814b4ebb937b0eb40ec579c5cee0dec0d10f74d6ff6fee3e"
+    },
+    {
+      "path": "framework/packages/runtime/streams/native_wake.c",
+      "bytes": 5028,
+      "sha256": "20990a5cee1a7c164b8a45fd73a12d1a55e958b149d6f4ab7777d82b9f0ca8fa"
+    },
+    {
+      "path": "framework/packages/runtime/streams/native_wake/stream_native_wake.goose",
+      "bytes": 2911,
+      "sha256": "8594ea5386ee46f07eec5f9605f9be2eca795778776bd68d1a64fe78b784a341"
+    },
+    {
+      "path": "framework/packages/runtime/streams/stream_server.goose",
+      "bytes": 727,
+      "sha256": "129818f20cad70dabc0a1c97c6af8c8e4e406f377c7c37b6ea27c8f021106d11"
+    },
+    {
+      "path": "framework/packages/runtime/streams/streams.goose",
+      "bytes": 19647,
+      "sha256": "c433214050c5594a6ef2e2ceea73e4a7f1c751a585691a2fd5743cf4ad1287b6"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/async_frames.goose",
+      "bytes": 6146,
+      "sha256": "66096f1179f0567e7d74fdeebb1521892d80e19fcf11719b093a4664c4466cee"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/async_tasks.goose",
+      "bytes": 18202,
+      "sha256": "9a79cbbfb786e06b9feb9069ba82a6b25fb50fdf827447c6c8f38c17512ca110"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/async_values.goose",
+      "bytes": 4865,
+      "sha256": "282d80fe95d6d3ee72ffbff008d5a2dc97aec304bd9e1632d2e6b5ad3dd3eff5"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/client.goose",
+      "bytes": 2524,
+      "sha256": "6b883afc640f631dba96a3834559fb52b5d48b4be03ea70fa5cccbf797237be2"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/component_owners.goose",
+      "bytes": 10004,
+      "sha256": "e633873d66d4ee0ce94f7daf7e492c4a0de93b41809130c9cd31bb8c25f1f6e9"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/component_scopes.goose",
+      "bytes": 2248,
+      "sha256": "256b8d82c8e90028e0d8cc0125d1d0cb31283274f86d3d231cb10ef652b065ee"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/component_streams.goose",
+      "bytes": 3714,
+      "sha256": "763552d7862122559614c202dcb4f5c8e44b87ffec618fcc5e63c91349c14d24"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/conformance.goose",
+      "bytes": 13206,
+      "sha256": "d3e994bdeda969073fc691bfa6602fd39af5400f112a199bcbe0da18d24d77cc"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/failure_scopes.goose",
+      "bytes": 6992,
+      "sha256": "b23e155cd38de65a1d499a2272acbda3476800ad24797e27d70dcb34f7d29a36"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/job_model.goose",
+      "bytes": 3095,
+      "sha256": "468191cd6e4972916efc2966570348421d0eca60b076011ad49241260be67687"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/owned_text.goose",
+      "bytes": 1195,
+      "sha256": "d97c20b6f07888e941535bf3360ef34190e0c31f7bd9f97f98ec475271477d4c"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/task_server.goose",
+      "bytes": 4610,
+      "sha256": "be51b38139631dcbd63e6c758a1c494c3001aa56a65d6b621294c3917b2c195b"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/third_party/goose_text/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "framework/packages/runtime/tasks/third_party/goose_text/text.goose",
+      "bytes": 2608,
+      "sha256": "5e35ca269c168ca9bc951c774ba43ccc2b642206ab69e1662312ca8351a28aea"
+    },
+    {
+      "path": "framework/packages/server/application.goose",
+      "bytes": 9132,
+      "sha256": "1c4adc44d2ec5dd56e7cab716abc52cdb9900593b0afbd74cf883dc511ffa667"
+    },
+    {
+      "path": "framework/packages/server/development/application_dev.goose",
+      "bytes": 2590,
+      "sha256": "2c102e7bdf0c629ecb14fdc890fc7e0d130c52c37d258bcad0e22f7703234588"
+    },
+    {
+      "path": "framework/packages/server/gzip_module.goose",
+      "bytes": 3424,
+      "sha256": "0113afd263047ae3c1ac29edfe21a5fa6e88f2f0bf9780dbd83f5cca3ca63e6b"
+    },
+    {
+      "path": "framework/packages/server/native/compression.h",
+      "bytes": 11121,
+      "sha256": "e68c6c8baa66c54eb418972abab6eca47b06e862f7839bef5c364926ba34ef02"
+    },
+    {
+      "path": "framework/packages/server/native/encoding.h",
+      "bytes": 3847,
+      "sha256": "6adffdfcca84effed9f0aaa2eb2ccf0365b20d9965c7563c2d062b10412c5ca7"
+    },
+    {
+      "path": "framework/packages/server/native/gzip.h",
+      "bytes": 5171,
+      "sha256": "c9f210daeccfd3e7745c841978874633b34213e8430f49df571e6fa6d1493ecf"
+    },
+    {
+      "path": "framework/packages/server/native/third_party/README.md",
+      "bytes": 1001,
+      "sha256": "1e8f774e434e7d4efea4c03e3030755c871c2ba19dde6526af6356565aee7641"
+    },
+    {
+      "path": "framework/packages/server/native/third_party/brotli/LICENSE",
+      "bytes": 1084,
+      "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94"
+    },
+    {
+      "path": "framework/packages/server/native/third_party/brotli/c/include/brotli/encode.h",
+      "bytes": 19820,
+      "sha256": "ee21de1fe3f724c94247340c9458c4c0ac78dafdf9759b85f1981897dfdfb086"
+    },
+    {
+      "path": "framework/packages/server/native/third_party/brotli/c/include/brotli/port.h",
+      "bytes": 11439,
+      "sha256": "d87dae6cce00aff76192a1db4fedc2a817967e14e652829349b8a75088f9e467"
+    },
+    {
+      "path": "framework/packages/server/native/third_party/brotli/c/include/brotli/shared_dictionary.h",
+      "bytes": 3521,
+      "sha256": "47c0d9c543e124c14e2062b2210036fe5745cd3199055810b762479515b60fed"
+    },
+    {
+      "path": "framework/packages/server/native/third_party/brotli/c/include/brotli/types.h",
+      "bytes": 2615,
+      "sha256": "96c9330e790aa6fe53f4cdd328d0a4b98e361b82913baa3219db73aadb11272c"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/LICENSE-APACHE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/LICENSE-MIT",
+      "bytes": 1067,
+      "sha256": "c496b4dd379d51e862ba7c4d41927a4c65b08f98402b722517c22ffeb0b90070"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/checksum.goose",
+      "bytes": 8686,
+      "sha256": "a7cb251117369971375181e900d9aff04b130fbed4b2f8e6ca0cb8343d1ccbe6"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/compress.build",
+      "bytes": 624,
+      "sha256": "715c01dc65ce03dea17a8ee91a90f1bc3de9373327c51a6b167d419d2abce545"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/compress.goose",
+      "bytes": 6844,
+      "sha256": "4a6813d218f55aefc70b48259ad3962df9b186548855bb90b9db02ddc479cc55"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/deflate.goose",
+      "bytes": 26854,
+      "sha256": "f2bd33290ff468d4c929f37f6c5612c0a4c7d65df6aa46427db6d3e8628e7fd3"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/huffman.goose",
+      "bytes": 6318,
+      "sha256": "76a50933cde5384b2a587b565040524f846f07ca6904b5e1c03fea9bfc80aa95"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/shim/crc32.c",
+      "bytes": 8042,
+      "sha256": "e2b37fcc44809f0a932c29f63c27efe2aa6866777535daabefdb9a0cff1df4c5"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/shim/deflate.c",
+      "bytes": 13809,
+      "sha256": "2d2dec7d3525ffe1779fb8526ae95afc7230bc629e8f7df86ab99bcd8578836d"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/zstd.goose",
+      "bytes": 33247,
+      "sha256": "211c6af10eb53c1d707e89dfc18b668dce566750bfaf276b646198261b42b872"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/zstd_fse.goose",
+      "bytes": 6913,
+      "sha256": "c40df9b5a8114d5fadf29c05e2dce63e4e21be74abb53af0276e260f2419a8b1"
+    },
+    {
+      "path": "framework/packages/server/third_party/goose_compress/zstd_literals.goose",
+      "bytes": 10108,
+      "sha256": "34086ddee4bd9cd28c80a3f92d091fa1d55f45176a72ef6863e5b183dc434759"
+    },
+    {
+      "path": "framework/packages/server/third_party/picohttpparser/LICENSE",
+      "bytes": 1377,
+      "sha256": "105ede4b0da8caa3a2ab6558999820cd2e9d3069c9d2802df7993f497b4f37ee"
+    },
+    {
+      "path": "framework/packages/server/third_party/picohttpparser/picohttpparser.c",
+      "bytes": 28211,
+      "sha256": "8aacb701e60a3a5c600f51845d9554463773eafed88f9c4f47472ed5dac6a942"
+    },
+    {
+      "path": "framework/packages/server/third_party/picohttpparser/picohttpparser.h",
+      "bytes": 3970,
+      "sha256": "1fc9074dd12418b2b91e55ef3a8279bccf8d3577b790dea6f2f908ab2a157f1c"
+    },
+    {
+      "path": "framework/packages/server/transport.c",
+      "bytes": 47287,
+      "sha256": "a3cc82f8271de33f2ccb14f739feab1a6c7eb9b733146b86b797a44016c0dd03"
+    },
+    {
+      "path": "native/compression/brotli/BROTLI-LICENSE",
+      "bytes": 1084,
+      "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94"
+    },
+    {
+      "path": "native/compression/brotli/c/common/constants.c",
+      "bytes": 621,
+      "sha256": "d3bc1f0582e0f9f4f506518b3d1696510669cd6695b036eb72f4c53d6fb3f7fd"
+    },
+    {
+      "path": "native/compression/brotli/c/common/constants.h",
+      "bytes": 8011,
+      "sha256": "8824ced468c3771d6daa91cbe935f39bc0e66cda34be30d97e9e4da9b50ed4b5"
+    },
+    {
+      "path": "native/compression/brotli/c/common/context.c",
+      "bytes": 7965,
+      "sha256": "ecad01b8542ea42f0f58408cd73ceb2aa24feb814ba2f8c2ace6bb173a8179be"
+    },
+    {
+      "path": "native/compression/brotli/c/common/context.h",
+      "bytes": 4666,
+      "sha256": "c7dc4baae59379679c57c9eb7019ac82199c9b42cd73ffba509b29529f5c753c"
+    },
+    {
+      "path": "native/compression/brotli/c/common/dictionary.c",
+      "bytes": 472009,
+      "sha256": "03e47c2060c511144045e1cedc0174a8ae076941aaa8060ac3a65bcb33ab392b"
+    },
+    {
+      "path": "native/compression/brotli/c/common/dictionary.h",
+      "bytes": 1951,
+      "sha256": "5d1679aea2303fba4ae7afc47f0ab1c5e8b0bb3bba1692ed005da4a6d4c28e49"
+    },
+    {
+      "path": "native/compression/brotli/c/common/platform.c",
+      "bytes": 513,
+      "sha256": "57ee8b0717d6c327abb4c552ecc8e528496f12476fc1e38103e9a5ff79c00732"
+    },
+    {
+      "path": "native/compression/brotli/c/common/platform.h",
+      "bytes": 18811,
+      "sha256": "fa154f2834130bff7b1b7ea2e88b0a5f2a386a22f9d640b20f01070b3e3245fa"
+    },
+    {
+      "path": "native/compression/brotli/c/common/shared_dictionary.c",
+      "bytes": 17424,
+      "sha256": "eff11f618b7cd5fbd4136c96ee53c8bdb0fe2cbc560cba1bd20bd1a1e9c76b3c"
+    },
+    {
+      "path": "native/compression/brotli/c/common/shared_dictionary_internal.h",
+      "bytes": 2413,
+      "sha256": "7f0217075d7ca6e493cc8da885b61449d909a079a617b7bee9d58c719d102899"
+    },
+    {
+      "path": "native/compression/brotli/c/common/transform.c",
+      "bytes": 10677,
+      "sha256": "9f91d725dd2e6cbfd886ece385bed079edd2288a610031384f985dba38839486"
+    },
+    {
+      "path": "native/compression/brotli/c/common/transform.h",
+      "bytes": 3209,
+      "sha256": "3a28f38539e661f22b8f7cd6478b76f1916903caa5b6ae708577c62ef3559122"
+    },
+    {
+      "path": "native/compression/brotli/c/common/version.h",
+      "bytes": 1723,
+      "sha256": "de35074cbc95a26d4cb4588ab4cf5aeae67d5ca5145239ca92065153faeb0efd"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/backward_references.c",
+      "bytes": 5673,
+      "sha256": "cb8ad86d36bc7a9eb68e91c9d50ec7ecd3e66c54e7dfb79877657ba0d9a52cb4"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/backward_references.h",
+      "bytes": 1301,
+      "sha256": "5bffd4f0b8bb5c4a1495cab9a8996704643b8880efb746acd84410abcd524331"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/backward_references_hq.c",
+      "bytes": 36639,
+      "sha256": "aa187661c10ed7737674b2aad76d54934409bf7b62ee9ce954b96fac76ae04db"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/backward_references_hq.h",
+      "bytes": 3868,
+      "sha256": "3ae3041ef62a09e55a19a8fe3c0970d25f4714737c82e790546b64d892ca3512"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/backward_references_inc.h",
+      "bytes": 8181,
+      "sha256": "c53d844433d3cd60e4114f9c08c42628c88b3916af39837bf05c59bc85cd433c"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/bit_cost.c",
+      "bytes": 813,
+      "sha256": "e0cc40fe575cfd26ae83c275742924c6b6099da78b436ff61dc4f2ecce239ee9"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/bit_cost.h",
+      "bytes": 1685,
+      "sha256": "e6e329cd5e7dc7fc8534fdb9624565aa4c57ec6c796ea9c2eed7442c7234d153"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/bit_cost_inc.h",
+      "bytes": 4109,
+      "sha256": "69cc09f85cc225e6b4207d8a76f4b7fc743e2e3de2f02b754830d46aa22428d1"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/block_encoder_inc.h",
+      "bytes": 1137,
+      "sha256": "fa99d29142869d28e6b4c471993e44b989f1350a9cfdbed7342f4b915329b9a8"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/block_splitter.c",
+      "bytes": 7395,
+      "sha256": "209c7550d5b1ff7334c3c4524135f71dc5cb9782908dd147d8dbf182f3ab9a9b"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/block_splitter.h",
+      "bytes": 1674,
+      "sha256": "00f0987293bfa9f04d2034bf2841f5cafeffb3091eadb53648e5dba8c4e124db"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/block_splitter_inc.h",
+      "bytes": 18673,
+      "sha256": "871dc10f4cf2d3385a4bc25f469e5d44349bc61ae52fdef82a77382fbdf7d196"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/brotli_bit_stream.c",
+      "bytes": 50750,
+      "sha256": "90e35d8d21be244932e191b89925a6f4fa7145e5241c17816b112b10d6b712a8"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/brotli_bit_stream.h",
+      "bytes": 3477,
+      "sha256": "07d41c8741bdf888ca29e6ee2db6a43c451521ce6184fe044b84017f42b17565"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/cluster.c",
+      "bytes": 1485,
+      "sha256": "eae0be564d039e57ee37442a7dd9560fe1ccf72c0aa8995f15c6ac9762ab22cb"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/cluster.h",
+      "bytes": 1024,
+      "sha256": "10e5b12dbb0142820cf7929428dfad25277b2403d39aeeaf0e7f1dc873040112"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/cluster_inc.h",
+      "bytes": 11826,
+      "sha256": "9875a8a2822b029dad7841eea87096b6e059087a066f4b3bc055a402d67f1291"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/command.c",
+      "bytes": 1019,
+      "sha256": "f93d033669d672a31a699ab7bd55c829204e85681e12cefdcb4ac3652f0dacd8"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/command.h",
+      "bytes": 6892,
+      "sha256": "68402cc7f3ccf6ea27d05a0ec2a50a479332ed6a68dae5644f80d7e0fbc7bec9"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/compound_dictionary.c",
+      "bytes": 6645,
+      "sha256": "3aa6e51b450a30ab6175651913ad0bc34a4a6f03f4cf4bcd79959ccd7a557a48"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/compound_dictionary.h",
+      "bytes": 2493,
+      "sha256": "7d510204f888db19b99e490471f80004fc3a6014a0afc0238f853291c1f0a48d"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/compress_fragment.c",
+      "bytes": 33255,
+      "sha256": "c122a8afad2be90ea58d584cc986cb4d242440b7439a2fd0e1e5b11fb448916e"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/compress_fragment.h",
+      "bytes": 3598,
+      "sha256": "5b6d76691554887e5184c00aaf06ad82fe58bc144f78bbbf405dc6e3ce29fa6a"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/compress_fragment_two_pass.c",
+      "bytes": 27182,
+      "sha256": "48dad1cc4d92916b503a70fb675fc97c2a4905d16df290e072d350c59bca6ace"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/compress_fragment_two_pass.h",
+      "bytes": 2879,
+      "sha256": "d5223c8ef9455951a5469fac6f4b0e0b27cbb4d08d7c47ba2cc0038a750fd90c"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/dictionary_hash.c",
+      "bytes": 147154,
+      "sha256": "be7df2cc9dff4184632ee23a487f1c4d7d52260ec7e74a4d6fa41cd3552c2365"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/dictionary_hash.h",
+      "bytes": 646,
+      "sha256": "5832378fc20a2becae2e2e84e823b33fe00f6decec12916ad744a54cab106df4"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/encode.c",
+      "bytes": 77437,
+      "sha256": "9e3cd62a58647b5ba43a260d2def29dbf4366818fe6b254fad5cc3fb4ef0509b"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/encoder_dict.c",
+      "bytes": 23281,
+      "sha256": "805d7d86a570ac971453818c8895e5b381eb96e017ace8bbfba5d7b4b2a43617"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/encoder_dict.h",
+      "bytes": 5046,
+      "sha256": "e672c7e3693d42cf6b93606d7db6509612bcf3b674da3d7d6a173151649c6f38"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/entropy_encode.c",
+      "bytes": 14584,
+      "sha256": "9c7888878d011780a0def57015bc79d3632cd0fb7f933e1a33dd59f6769e7ed6"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/entropy_encode.h",
+      "bytes": 4057,
+      "sha256": "81ae47ddfe129d78513530430b26a313ba1fd4b46a0347c086f95ddf9e19a539"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/entropy_encode_static.h",
+      "bytes": 32951,
+      "sha256": "685f5a695718319785cec9255b4cafd38415519ff852e6fc3f7a490bb45e6ec9"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/fast_log.c",
+      "bytes": 6024,
+      "sha256": "dd942802bed5f34cbbec595e46407f7b706f304e70e11cd1f616958153c75095"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/fast_log.h",
+      "bytes": 1650,
+      "sha256": "b65806354bfc6094c7d6454a337389ff65e3fb6f33e813e8d7ca68abe82d8643"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/find_match_length.h",
+      "bytes": 2194,
+      "sha256": "2e4b1410a01abbd493760a6b2959ac936d507637896a71be56fc008ab19e0d96"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/hash.h",
+      "bytes": 24214,
+      "sha256": "f742e641d820015173e79daaefd6aaebd155279035cdf26121c84501caf4a33f"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/hash_composite_inc.h",
+      "bytes": 5097,
+      "sha256": "6b77329089219d157954ae229ce438a127e123dec8aff6ca437d73845055abd4"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/hash_forgetful_chain_inc.h",
+      "bytes": 10971,
+      "sha256": "f0b89b82797e20cacccedfe2aeccdc65f6c728231a153cfc063be14dacf911da"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/hash_longest_match64_inc.h",
+      "bytes": 10134,
+      "sha256": "908fc06782eefbd1bb362b14dd3d4813139227fe500921aed110e6435d65b47e"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/hash_longest_match_inc.h",
+      "bytes": 9991,
+      "sha256": "bb99874f480bd57884c7bcabc24f91b3cb0a4d03c1dff4e85eabf5c354b42a21"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/hash_longest_match_quickly_inc.h",
+      "bytes": 9340,
+      "sha256": "f3578a04b695d7974744365f61bad5e6664fd5baa3efb985c7f4e77f0e883006"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/hash_rolling_inc.h",
+      "bytes": 7226,
+      "sha256": "4e8e46bf74dfccb32d3cf05c29b0ada93841ea78d42863f4aec255e164332d68"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/hash_to_binary_tree_inc.h",
+      "bytes": 13081,
+      "sha256": "78a8c973f2cdba8085019f7f18c48b5c5d558c797eec5e1104596e452c06d36d"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/histogram.c",
+      "bytes": 3229,
+      "sha256": "cc95ce4153d567384744cd65b9b35208c6721675b950fe477415dd502362ab5d"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/histogram.h",
+      "bytes": 1875,
+      "sha256": "0dafdaa2b058a6c381bed2005909d384f16c93ba4d921b71f38638973f452e72"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/histogram_inc.h",
+      "bytes": 1401,
+      "sha256": "618857bb0d76c2647b26730413ddcf1ddecc63567adb5a1437eb7ff711670a71"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/literal_cost.c",
+      "bytes": 5839,
+      "sha256": "729fd847e69d598b668e8395f5389d86601ed46b3f94a639d567b96939d5cdbb"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/literal_cost.h",
+      "bytes": 916,
+      "sha256": "bb48f18029a3ecc965fcf09ae16cf87f24f78ffa0379fc5358e64c2ceb274657"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/memory.c",
+      "bytes": 5630,
+      "sha256": "1b2dbf45e39d57b75f98c16b8a804b552165d41458879af1b359b9cbd4e205e2"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/memory.h",
+      "bytes": 4358,
+      "sha256": "db5b07719595e6e53ee97e598a8c5a0cb5754e30eab4885edec4f88cc999d3ca"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/metablock.c",
+      "bytes": 26698,
+      "sha256": "22e4cc65ee3a582b417d786367bb3fbe633242943822b2c070a827d15bc9f255"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/metablock.h",
+      "bytes": 4012,
+      "sha256": "4d7840567c202dd3ad5fa6a20d3f15ed4529ae1267f4f899d52b2e2cce2e84f5"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/metablock_inc.h",
+      "bytes": 7642,
+      "sha256": "b9b5a44ca557107663bba1720da0a2a15b7a05de1e1682020adc06cde34eebd8"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/params.h",
+      "bytes": 1169,
+      "sha256": "17622cee345766eaa7686d68637b9d00de03e2dd4bce57b69b465b07ece382c1"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/prefix.h",
+      "bytes": 1969,
+      "sha256": "cbb05a9d553fd84207ef65ec2cf7c634915e7334bf24554d0d7e80c4f87a6e11"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/quality.h",
+      "bytes": 7592,
+      "sha256": "09ae4f734323315c20b45f1f5834a9c4463e6e196ccc4252c648d896c0326f14"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/ringbuffer.h",
+      "bytes": 6009,
+      "sha256": "a24eed90d9640b4a77dabc5e8465db4d419b50d540dd6c3694838363361c7d0a"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/state.h",
+      "bytes": 3040,
+      "sha256": "1a85e1eeccc4a3d4442480b5f5f4fc8ecb3a760068166dbb5d7d7aeb3a8f35ea"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/static_dict.c",
+      "bytes": 21117,
+      "sha256": "05e78241c466bcf37872b6ef6f43eb30c3003899da8546b3583ade8f40603ba8"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/static_dict.h",
+      "bytes": 1275,
+      "sha256": "e23dc91d970e14b347b45477ea111b1a99aeb8cbe05d8013308ab2ef9de7b887"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/static_dict_lut.h",
+      "bytes": 469710,
+      "sha256": "e32838a6f4960e407c77c6e9d51ced2411c28bb852e337056691fba8d94c33cc"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/utf8_util.c",
+      "bytes": 2269,
+      "sha256": "fbc9cbff09159ea252a18b06f140e91157eeee48c0bb9000cfbe1717901a7d75"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/utf8_util.h",
+      "bytes": 905,
+      "sha256": "0790b75dc8219828abf4bd22234a4431aa97f3eefbf7bb7f2cd466ca6795687c"
+    },
+    {
+      "path": "native/compression/brotli/c/enc/write_bits.h",
+      "bytes": 2862,
+      "sha256": "8e8347791631804874c09007a74661f77b617215bec6849e2f863b530798a1a6"
+    },
+    {
+      "path": "native/compression/brotli/gandr_brotli.c",
+      "bytes": 602,
+      "sha256": "826f7a2dccea0c4a78285075b872afe5511b4fe77d8003d6a929d0915b314b66"
+    },
+    {
+      "path": "native/compression/brotli/include/brotli/decode.h",
+      "bytes": 16886,
+      "sha256": "20d0a87a96bc25a3af7557075be87be4393e88a5fb564db08e92884dee17d841"
+    },
+    {
+      "path": "native/compression/brotli/include/brotli/encode.h",
+      "bytes": 19841,
+      "sha256": "3403a597eff24ff45903128feb471e4dd5138f624104ebe058a9d90ed905550c"
+    },
+    {
+      "path": "native/compression/brotli/include/brotli/port.h",
+      "bytes": 11439,
+      "sha256": "d87dae6cce00aff76192a1db4fedc2a817967e14e652829349b8a75088f9e467"
+    },
+    {
+      "path": "native/compression/brotli/include/brotli/shared_dictionary.h",
+      "bytes": 3535,
+      "sha256": "86230f0aaf533044d85d92f84b5aec8b7e4e231d4b64b098604083e7866e8097"
+    },
+    {
+      "path": "native/compression/brotli/include/brotli/types.h",
+      "bytes": 2615,
+      "sha256": "96c9330e790aa6fe53f4cdd328d0a4b98e361b82913baa3219db73aadb11272c"
+    },
+    {
+      "path": "native/compression/gzip/gzip_module.generated.c",
+      "bytes": 517375,
+      "sha256": "c5f27ba9a112433d224427a7a49d15a3721b88b483c960b6fca0ca55d28153eb"
+    },
+    {
+      "path": "native/compression/gzip/gzip_module.static.c",
+      "bytes": 1063,
+      "sha256": "1aba4f44bbce2c69c04b93c3c1a2dc2b83f24ee720e8e9adb2c86d65b32ad1e4"
+    },
+    {
+      "path": "native/compression/static-codec-recipe.json",
+      "bytes": 1406,
+      "sha256": "2f13b3f278f6263a8be6839e090a3c46eb1eacd5e8f771ceec2177829f285525"
+    },
+    {
+      "path": "native/libuv/LICENSE",
+      "bytes": 1079,
+      "sha256": "16de0c32b265cb7d46a6d3bd614f259dd4d693a5e26b3407b04aae8d73041f0c"
+    },
+    {
+      "path": "native/libuv/core-source-files.txt",
+      "bytes": 136,
+      "sha256": "6c3818c2fa6cab3ec3347b4287dc1757b2998114ad71388d2c64b78efe98fc43"
+    },
+    {
+      "path": "native/libuv/include/uv.h",
+      "bytes": 70509,
+      "sha256": "67b062ea0de8a660a8907553a20acf918bfd02ba289e2f0a28f6c55a0a935795"
+    },
+    {
+      "path": "native/libuv/include/uv/aix.h",
+      "bytes": 1615,
+      "sha256": "bed77e4cf6c06f1224e681cbe607eff04713ca0c1e1f4a102e6a6565ee3f02aa"
+    },
+    {
+      "path": "native/libuv/include/uv/bsd.h",
+      "bytes": 1641,
+      "sha256": "963533ff4b16f72a204a8c760896a857c54d0ac50570f1793e3bef1f2ae8b35f"
+    },
+    {
+      "path": "native/libuv/include/uv/darwin.h",
+      "bytes": 3213,
+      "sha256": "222b6dd3ce67cfbb735b14b1662f065fc23570d6969acf463b39d946b7590d8c"
+    },
+    {
+      "path": "native/libuv/include/uv/errno.h",
+      "bytes": 11094,
+      "sha256": "53cdd62b9686b8b0e7b2230c9b5459b2ec1053be878c40b8b12e25dc5d3a0f57"
+    },
+    {
+      "path": "native/libuv/include/uv/linux.h",
+      "bytes": 1781,
+      "sha256": "adce0ed0821c8466a87a0a4c9e0df9ea7e4a4b24d099c7d7ed196f72a13f669d"
+    },
+    {
+      "path": "native/libuv/include/uv/os390.h",
+      "bytes": 1553,
+      "sha256": "98388ae32ce2c4390b82c3529539d2a476c44f590e960ed30a79f72b807ecd02"
+    },
+    {
+      "path": "native/libuv/include/uv/posix.h",
+      "bytes": 1606,
+      "sha256": "e9d7218b34e6e89b7b412891b7e2aa8b3a561c5ce9714c1f4def6c8a8593a6a6"
+    },
+    {
+      "path": "native/libuv/include/uv/sunos.h",
+      "bytes": 1985,
+      "sha256": "29d4b4ef48dc3c3ab32d75e0a85bcb80e084d42b32aae40d67fc1d882b93298a"
+    },
+    {
+      "path": "native/libuv/include/uv/threadpool.h",
+      "bytes": 1505,
+      "sha256": "09ae41099af710289155be012df45c2fce04da6a02e813278b4558935e645938"
+    },
+    {
+      "path": "native/libuv/include/uv/tree.h",
+      "bytes": 52889,
+      "sha256": "7b3ff9923e5132683ba64d2018a3958a7f5d971df4b074ea65891fac2d99e5ae"
+    },
+    {
+      "path": "native/libuv/include/uv/unix.h",
+      "bytes": 19817,
+      "sha256": "59489f65115965132ba484e779094a565b42fb45d0d16b8b247b019346c1194d"
+    },
+    {
+      "path": "native/libuv/include/uv/version.h",
+      "bytes": 1831,
+      "sha256": "78d2e54ced07063130ee64c63f6984d563d828bde13d83c4050e93a4d72256fa"
+    },
+    {
+      "path": "native/libuv/include/uv/win.h",
+      "bytes": 33768,
+      "sha256": "d4454f3f3e3d5b0919429bb941f53550fcd21159d467fa9f72d7828c74d734f5"
+    },
+    {
+      "path": "native/libuv/linux-unix-source-files.txt",
+      "bytes": 242,
+      "sha256": "d520ed470e2815327cbace04d462a81d5b884a52927a795f2a688e03978b00c4"
+    },
+    {
+      "path": "native/libuv/src/fs-poll.c",
+      "bytes": 7607,
+      "sha256": "f2bb2abd07e59701b3340de489e645f25d614cf9e689110c7d58f10d4f0b0717"
+    },
+    {
+      "path": "native/libuv/src/ftlc/core.c",
+      "bytes": 42759,
+      "sha256": "52df1ad801b2f783c033c7418f70d4d8a99a3f051a1982aa13b51ccdb04996b0"
+    },
+    {
+      "path": "native/libuv/src/ftlc/linux.c",
+      "bytes": 67473,
+      "sha256": "f70d930cfbda9415cac9395ab2cc8f9e4d68e166e6896f901209da4dc8e998c3"
+    },
+    {
+      "path": "native/libuv/src/ftlc/tty.c",
+      "bytes": 13418,
+      "sha256": "0151f30872a4b788792c7dfd615dc29c35c8bac3684555513be0f8af3a210be7"
+    },
+    {
+      "path": "native/libuv/src/ftlc/udp.c",
+      "bytes": 39476,
+      "sha256": "f036f2fef5d74c51c6cab16c34183a2c157672a1a1fa80d76e29c9ebaf2cf729"
+    },
+    {
+      "path": "native/libuv/src/heap-inl.h",
+      "bytes": 7053,
+      "sha256": "e8dbafbe40150143a740e9b1aff03c4e623ebfe5d6b5e1834a09626a303ddbc2"
+    },
+    {
+      "path": "native/libuv/src/idna.c",
+      "bytes": 12837,
+      "sha256": "d064e429df055d83ecba6eb9e071b948acd4fd95b64bafcbf506d54f9c000167"
+    },
+    {
+      "path": "native/libuv/src/idna.h",
+      "bytes": 1449,
+      "sha256": "d72fc711db6309e6c6ec0fc777cb0bcbcfa3942262be25d315ac469db2787559"
+    },
+    {
+      "path": "native/libuv/src/inet.c",
+      "bytes": 8068,
+      "sha256": "ff244db2646274941af96691e085826fa041adff56326fe28c26ab5610a96e48"
+    },
+    {
+      "path": "native/libuv/src/queue.h",
+      "bytes": 2671,
+      "sha256": "abdeddeefb025fcdeff7737d4d465d89081ab2c3cc08a423c042ee2093b8695a"
+    },
+    {
+      "path": "native/libuv/src/random.c",
+      "bytes": 3423,
+      "sha256": "62de4d70078fd59ff0fe8bce06ee09e51ee024fda03e813ec1e2d4705df3ce89"
+    },
+    {
+      "path": "native/libuv/src/strscpy.c",
+      "bytes": 1449,
+      "sha256": "0058568b1a47d2a35ce3dd32d52463af5e066c1065fbb6dc28dd68107a978c1c"
+    },
+    {
+      "path": "native/libuv/src/strscpy.h",
+      "bytes": 1748,
+      "sha256": "e3e5f81613b169ccd76eee4972d37e7cd5d875ac20d578467b2e42ee5c7f4051"
+    },
+    {
+      "path": "native/libuv/src/strtok.c",
+      "bytes": 1656,
+      "sha256": "fdcd8971cef7aff15ed950c8d71521888eb57ab48b62196e1f4170b4cf522d2c"
+    },
+    {
+      "path": "native/libuv/src/strtok.h",
+      "bytes": 1271,
+      "sha256": "2bb2ed731c7afb0efb14670854bc47fe435d72e93cb7b5a1ba99fc5d0548467f"
+    },
+    {
+      "path": "native/libuv/src/thread-common.c",
+      "bytes": 3941,
+      "sha256": "0ce1ce99b53c1e453439fae0be62c417fca8a1850cd97be65ace5b36b306a7b9"
+    },
+    {
+      "path": "native/libuv/src/threadpool.c",
+      "bytes": 11089,
+      "sha256": "29e60a2409e78b8d9d695d9d2d05a57a59214ef6d0319d05bc646faa3a4e7538"
+    },
+    {
+      "path": "native/libuv/src/timer.c",
+      "bytes": 5214,
+      "sha256": "6c23b86920e312253888c0126611c9499e79e73c65e8d75975d5c3dbf87abec2"
+    },
+    {
+      "path": "native/libuv/src/unix/aix-common.c",
+      "bytes": 3012,
+      "sha256": "61a1cbb342c5e334622ba194927ec9cff8642e5dea7c5972c17f531123c3ebcf"
+    },
+    {
+      "path": "native/libuv/src/unix/aix.c",
+      "bytes": 33695,
+      "sha256": "3238e579ed31ffd365bbbe67a908be92b417995832377de33fa452ca7c1a09ff"
+    },
+    {
+      "path": "native/libuv/src/unix/async.c",
+      "bytes": 8539,
+      "sha256": "281f8186a82076280201be102f01084c160ed43b612b62a94a7deddc30fa335c"
+    },
+    {
+      "path": "native/libuv/src/unix/bsd-ifaddrs.c",
+      "bytes": 4921,
+      "sha256": "6e707479ecad64dadeee26d69f35e3f8c308eef05f9d0ae047969b709235c6ba"
+    },
+    {
+      "path": "native/libuv/src/unix/bsd-proctitle.c",
+      "bytes": 2691,
+      "sha256": "de7a812d80445c3dc10d4a25f5436c73630e2b0da2f8cfb642bacb8e068cdfad"
+    },
+    {
+      "path": "native/libuv/src/unix/core.c",
+      "bytes": 42648,
+      "sha256": "082c9592fa6edc0a9b0fde42d4f0076a6a5d161935e8099d1afb7d36e00fe0b4"
+    },
+    {
+      "path": "native/libuv/src/unix/cygwin.c",
+      "bytes": 1799,
+      "sha256": "3a3e54f103ec1962b21ab54f15057b7d0755bbf53b7bcf774d9445e65b0e196f"
+    },
+    {
+      "path": "native/libuv/src/unix/darwin-proctitle.c",
+      "bytes": 7057,
+      "sha256": "bdca03b0a801afdcdb58fb1ef1c28a19671ef0e3f32b3151337e67fd6a8d3017"
+    },
+    {
+      "path": "native/libuv/src/unix/darwin-stub.h",
+      "bytes": 3810,
+      "sha256": "d397fe8920a057dbf335b5eb91c82122e0f0b61281cd0dcb9fd45420bd9de7d8"
+    },
+    {
+      "path": "native/libuv/src/unix/darwin.c",
+      "bytes": 6743,
+      "sha256": "d8d6850bc8ea03d79b2bd60aaeb307d5ed77b50b3c64b124c4a0e83f4695330d"
+    },
+    {
+      "path": "native/libuv/src/unix/dl.c",
+      "bytes": 2272,
+      "sha256": "fe5d987911461b7f680474ee3886884a6f3325dff0a4bc038734a088ee227ff1"
+    },
+    {
+      "path": "native/libuv/src/unix/freebsd.c",
+      "bytes": 7083,
+      "sha256": "96435cd30b88574398795fb481e9fccd250c46ec63dd1c9a3183268d78729f6d"
+    },
+    {
+      "path": "native/libuv/src/unix/fs.c",
+      "bytes": 56024,
+      "sha256": "8b7eec44cceb050818fdc572a0e0e9b30e6ed37a8e060d2cff804b42f4e5007b"
+    },
+    {
+      "path": "native/libuv/src/unix/fsevents.c",
+      "bytes": 28222,
+      "sha256": "47d322e4e5eef9481311e6a50da0a186b9f285dbd5f00ae769e3e179266ba3ff"
+    },
+    {
+      "path": "native/libuv/src/unix/getaddrinfo.c",
+      "bytes": 6581,
+      "sha256": "6a72fa3fe594b6ae7162b680466a35c90cac01c288b34ec6272a7b3571df5e74"
+    },
+    {
+      "path": "native/libuv/src/unix/getnameinfo.c",
+      "bytes": 3656,
+      "sha256": "d03f67efc8cd7953349fe91274456c6db44cfed343128c5a473c2e387d0b8bfe"
+    },
+    {
+      "path": "native/libuv/src/unix/haiku.c",
+      "bytes": 4366,
+      "sha256": "354990dfdf4665c9f3b6d76baaa4b52087c5da5dd55e470dfb6f1212e0c1f9ae"
+    },
+    {
+      "path": "native/libuv/src/unix/hurd.c",
+      "bytes": 4335,
+      "sha256": "16b53fdde1ae273690bccfa8b7c3c4c22a72c4f4bc8773622dcc2344d7eb5987"
+    },
+    {
+      "path": "native/libuv/src/unix/ibmi.c",
+      "bytes": 16337,
+      "sha256": "70fbdeabd878e664ce28dcf9b0331153c6e7b006d9c1037270f4f93dfe432973"
+    },
+    {
+      "path": "native/libuv/src/unix/internal.h",
+      "bytes": 14802,
+      "sha256": "733d32c2f16995005302cba7419f8dcb4393f62dd865dc0c61afea5337ec3b2e"
+    },
+    {
+      "path": "native/libuv/src/unix/kqueue.c",
+      "bytes": 17089,
+      "sha256": "5b48ec9f43fe731f8e1f312752b9fc96ad7ce6178ea10ed6cddcd2c3d111f8b6"
+    },
+    {
+      "path": "native/libuv/src/unix/linux.c",
+      "bytes": 67027,
+      "sha256": "49c580568444b3da02f11ef63c7881afbe6f6f304f1414da55e80c217261c9ce"
+    },
+    {
+      "path": "native/libuv/src/unix/loop-watcher.c",
+      "bytes": 4433,
+      "sha256": "352e6272f340f424fba5ff6e28705b0b22c3a8903913d0ea6bbb6ba7c2293fb5"
+    },
+    {
+      "path": "native/libuv/src/unix/loop.c",
+      "bytes": 5836,
+      "sha256": "f78618997724442fbd91ff135161278650c9226b78cb37ce9e081086f1ab83bf"
+    },
+    {
+      "path": "native/libuv/src/unix/netbsd.c",
+      "bytes": 6697,
+      "sha256": "1f9479148b091dfc89c23e1c59e33c9571618f64484d5fbfcb98b2a0266d7762"
+    },
+    {
+      "path": "native/libuv/src/unix/no-fsevents.c",
+      "bytes": 1577,
+      "sha256": "9d91a46c8477fd7145eac8b668da1041a69f5b12812b18888ad3eae85397d987"
+    },
+    {
+      "path": "native/libuv/src/unix/no-proctitle.c",
+      "bytes": 1534,
+      "sha256": "65a37c263a39f59943856e3d6bf2119692cfaacdde13f05112411cd3edd15ec5"
+    },
+    {
+      "path": "native/libuv/src/unix/openbsd.c",
+      "bytes": 6124,
+      "sha256": "1c1017d014096c8003184f8a39d32b3491e8fef4327e644348a717e1951fa8c8"
+    },
+    {
+      "path": "native/libuv/src/unix/os390-proctitle.c",
+      "bytes": 3570,
+      "sha256": "627cd81bf8925ced5e39ededce1fa50c9b77dba581a35383113a1520e015478d"
+    },
+    {
+      "path": "native/libuv/src/unix/os390-syscalls.c",
+      "bytes": 12268,
+      "sha256": "76c5779fa2be1665b8d82c1e010eb37a9b216f8bdbdbd1a48f8c4f8985edc3d6"
+    },
+    {
+      "path": "native/libuv/src/unix/os390-syscalls.h",
+      "bytes": 2666,
+      "sha256": "a0f585c827df219b526b9786caebc8c21fd4db9ea8d568c07264f24a266cd4f9"
+    },
+    {
+      "path": "native/libuv/src/unix/os390.c",
+      "bytes": 27948,
+      "sha256": "594a6d34d4529fd1b9aedbecf0b6284e4a11f1d631ff06a273ef67a7adc5ce46"
+    },
+    {
+      "path": "native/libuv/src/unix/pipe.c",
+      "bytes": 13132,
+      "sha256": "e6a42b73b6551cf5988ef83aa36085cec589f16efe7d01fbf606d0e3668bac9c"
+    },
+    {
+      "path": "native/libuv/src/unix/poll.c",
+      "bytes": 4372,
+      "sha256": "ff5765d72d086c06dac8ebffd10d7ca54202cb47696de4ce3fdd6e0006e99f2f"
+    },
+    {
+      "path": "native/libuv/src/unix/posix-hrtime.c",
+      "bytes": 1411,
+      "sha256": "e0b6901588b417222c48c6b321d642f53f6b3ccd2512d86f3f5898dcd95b3671"
+    },
+    {
+      "path": "native/libuv/src/unix/posix-poll.c",
+      "bytes": 10590,
+      "sha256": "79668ed80622686315b3be017c2da60ff8c7cbcc711d25177be312cf7c12be59"
+    },
+    {
+      "path": "native/libuv/src/unix/process.c",
+      "bytes": 31140,
+      "sha256": "fe6f047a49bf247e45d2f2957286479961bcbd8e5347cca7f5eea66e786617cf"
+    },
+    {
+      "path": "native/libuv/src/unix/procfs-exepath.c",
+      "bytes": 1525,
+      "sha256": "56136e384f79f6691f8cc2976cd01d0a02019802d4be619d7c91cb21d413ada6"
+    },
+    {
+      "path": "native/libuv/src/unix/proctitle.c",
+      "bytes": 4060,
+      "sha256": "16ff3c208dcce3798dc80bf596828a93f6ac42b1732e1ba75c331dfa3e90fffe"
+    },
+    {
+      "path": "native/libuv/src/unix/qnx.c",
+      "bytes": 3695,
+      "sha256": "10108ddca17400c7f684745ee6ca2a58ce4728804068373c8d34462ab21c2e16"
+    },
+    {
+      "path": "native/libuv/src/unix/random-devurandom.c",
+      "bytes": 2551,
+      "sha256": "e774597ce4da739ad57317041aa0aaf00ae48b04f2359940188ab04475613420"
+    },
+    {
+      "path": "native/libuv/src/unix/random-getentropy.c",
+      "bytes": 1968,
+      "sha256": "9bf7967967b6609810f42c72229edd086890864d4b78ed8c3269064a72769fe3"
+    },
+    {
+      "path": "native/libuv/src/unix/random-getrandom.c",
+      "bytes": 2508,
+      "sha256": "149b6b2b9b9213f1355651c618e17b4dd2599ccafa1619ac3a8d7916a471f2a5"
+    },
+    {
+      "path": "native/libuv/src/unix/random-sysctl-linux.c",
+      "bytes": 2847,
+      "sha256": "c5a344dfdd20029700c0686c3ca685e8e67931fa2a35d84b01b10b5a8ad812a0"
+    },
+    {
+      "path": "native/libuv/src/unix/signal.c",
+      "bytes": 15341,
+      "sha256": "b3f8f81f279e21c1e97a2564fffd49dfff829a2938f60ca5e37b5c9034e10601"
+    },
+    {
+      "path": "native/libuv/src/unix/stream.c",
+      "bytes": 41322,
+      "sha256": "c14a96b8297ee6fdc1cd3b34dfcea80d56b4c19af288b66c5904f0293fb42d4a"
+    },
+    {
+      "path": "native/libuv/src/unix/sunos.c",
+      "bytes": 22325,
+      "sha256": "14cd916ed0ade5b31e80c8ed9e3e0497f144286609f087ef143a28c15f53a9f8"
+    },
+    {
+      "path": "native/libuv/src/unix/sysinfo-loadavg.c",
+      "bytes": 1456,
+      "sha256": "cd11de556cfa6371860a694e2d302037349d94b7b446506e721d412e97ea0334"
+    },
+    {
+      "path": "native/libuv/src/unix/sysinfo-memory.c",
+      "bytes": 1536,
+      "sha256": "d0fc16262a6406a9dd547044895475d9a3b1f1e11bb3b23e4880cf5945121272"
+    },
+    {
+      "path": "native/libuv/src/unix/tcp.c",
+      "bytes": 17367,
+      "sha256": "4485fec75f1596d9025164733dc102478bca089ffac64199261a5fa89abb0def"
+    },
+    {
+      "path": "native/libuv/src/unix/thread.c",
+      "bytes": 18908,
+      "sha256": "f6d253eb786e8e55d3addf1b59143cf8dee969ed4ab35eda4adfec9c8a1f30c6"
+    },
+    {
+      "path": "native/libuv/src/unix/tty.c",
+      "bytes": 13307,
+      "sha256": "dce282fac3f009595904540f17ea5d3b3f623d0a4e76c0614469431d5f0df6e7"
+    },
+    {
+      "path": "native/libuv/src/unix/udp.c",
+      "bytes": 39365,
+      "sha256": "616efb57d7dfff6dcd7017aff1822e9bd53b6b3665582873296ce68282b04f8d"
+    },
+    {
+      "path": "native/libuv/src/uv-common.c",
+      "bytes": 23367,
+      "sha256": "c7747d3289fbeaf62c7c685dda62a9255c7ec3897a3902d519720233c459597f"
+    },
+    {
+      "path": "native/libuv/src/uv-common.h",
+      "bytes": 17118,
+      "sha256": "0d3cbcc565b40db3edebecd1f9984cf5cd01b3fd36f32aba756240109941b80a"
+    },
+    {
+      "path": "native/libuv/src/uv-data-getter-setters.c",
+      "bytes": 3126,
+      "sha256": "ce7fab84519adc0f9b63c268fcb5a73e643a4d9a22db125cf58db88a6acd38ee"
+    },
+    {
+      "path": "native/libuv/src/version.c",
+      "bytes": 1751,
+      "sha256": "53296d9934d952545064673758e3ed46c10ab52e34ce540fbab4c595a0b44bfa"
+    },
+    {
+      "path": "native/libuv/src/win/async.c",
+      "bytes": 2869,
+      "sha256": "1e5ada382b401de43aa64e31212bbdb2c6c33d576ae6f19959c7e216a99b3243"
+    },
+    {
+      "path": "native/libuv/src/win/atomicops-inl.h",
+      "bytes": 2293,
+      "sha256": "6e49ffc21c8d8d67d2ba754a64d53ee6129de0c71ebd8cc6a272eee0e0c9b79b"
+    },
+    {
+      "path": "native/libuv/src/win/core.c",
+      "bytes": 21550,
+      "sha256": "0ec52fe2b707e89b7ae5c73aba78dfea9cdcea19c59c196a9983e0c3a27e7597"
+    },
+    {
+      "path": "native/libuv/src/win/detect-wakeup.c",
+      "bytes": 2264,
+      "sha256": "914143627a1a97fafbf64a71564dce389a877b2e5aa9797f12dbc2811bd71d7a"
+    },
+    {
+      "path": "native/libuv/src/win/dl.c",
+      "bytes": 4396,
+      "sha256": "2b5c586518c6e3b02108e5a47c0ae481a5059dbd2af4031bcc5402b16b013048"
+    },
+    {
+      "path": "native/libuv/src/win/error.c",
+      "bytes": 8485,
+      "sha256": "86ff88cfc86889d44a1fc2a639d86f5dc2fcf208abd38cbd80de5a0376444f67"
+    },
+    {
+      "path": "native/libuv/src/win/fs-event.c",
+      "bytes": 17601,
+      "sha256": "01a8d1b44bc66edfe377f3651df755726b11ee85f897edc2eae20b628ad95ad3"
+    },
+    {
+      "path": "native/libuv/src/win/fs-fd-hash-inl.h",
+      "bytes": 6886,
+      "sha256": "1365f18d01c4117b0f42cfb2e0065f37ad62e4f5214b150cbf660f986955bb2d"
+    },
+    {
+      "path": "native/libuv/src/win/fs.c",
+      "bytes": 93004,
+      "sha256": "88371c5d9dfc4c5b783bd509ef3656ca75478462200554096a3a36381c6a1f38"
+    },
+    {
+      "path": "native/libuv/src/win/getaddrinfo.c",
+      "bytes": 12084,
+      "sha256": "6c6157588e57efc05a65c663cbbfc395896980d79fb66636232a95f1a557afba"
+    },
+    {
+      "path": "native/libuv/src/win/getnameinfo.c",
+      "bytes": 4079,
+      "sha256": "442c7f6c1fe0e14dec719c9cb3cb313bb6dcd3091aaf79921ccb4329cf8d3bb2"
+    },
+    {
+      "path": "native/libuv/src/win/handle-inl.h",
+      "bytes": 6723,
+      "sha256": "0b8763a63a0c000820e92fbb52faf6d4df46569f839e3d4471eac12dd7537b5c"
+    },
+    {
+      "path": "native/libuv/src/win/handle.c",
+      "bytes": 3987,
+      "sha256": "36778077a3ad0fb0ee55ccdba904e7393f74601be72be989110be4ee26ff753d"
+    },
+    {
+      "path": "native/libuv/src/win/internal.h",
+      "bytes": 10405,
+      "sha256": "19733d0c0a6f551b1f20a96a8dc8ec75cb84b2d67c7f086d3af6a03b446573ec"
+    },
+    {
+      "path": "native/libuv/src/win/loop-watcher.c",
+      "bytes": 7998,
+      "sha256": "b349a8ebf8f330418f7d15739441fdbd648b96ae7c4161a3d1145494a0c46c3a"
+    },
+    {
+      "path": "native/libuv/src/win/pipe.c",
+      "bytes": 78881,
+      "sha256": "bb9ead6fb945abff52218403a4fa5c4a6278c647f408e424932bb575a829b6f0"
+    },
+    {
+      "path": "native/libuv/src/win/poll.c",
+      "bytes": 17211,
+      "sha256": "b58fcd1b028358f9ff9d2406de6b987aadca7a3c414e9a3b5aff9b12e0975235"
+    },
+    {
+      "path": "native/libuv/src/win/process-stdio.c",
+      "bytes": 12517,
+      "sha256": "b0a1f8acadb49304dd6d443d0defa1be7f053580108f4aa1b6e253306dcd6263"
+    },
+    {
+      "path": "native/libuv/src/win/process.c",
+      "bytes": 41124,
+      "sha256": "a942e890b5d3e1db4cc63e4d800eb4f7faaa9034c87941a250c19eaaf5b1fac1"
+    },
+    {
+      "path": "native/libuv/src/win/req-inl.h",
+      "bytes": 8166,
+      "sha256": "1372c4fb6230c4ebd3eb3d59b098aba89d76684ca805a19d3f760397b52e2d8a"
+    },
+    {
+      "path": "native/libuv/src/win/signal.c",
+      "bytes": 8221,
+      "sha256": "ec9f49b9fceaea0d19aeacd282beb24a6f4898c1191aeea48f7a7b0df523fe95"
+    },
+    {
+      "path": "native/libuv/src/win/snprintf.c",
+      "bytes": 1546,
+      "sha256": "2596b168ad64f54e94b95779f654326c107f43e0645efa11185f8e9b04ec2f6f"
+    },
+    {
+      "path": "native/libuv/src/win/stream-inl.h",
+      "bytes": 2005,
+      "sha256": "071341e25de533dc19eeb3ee3ff3985caae7578c8da9109ffcf08b6574584712"
+    },
+    {
+      "path": "native/libuv/src/win/stream.c",
+      "bytes": 6543,
+      "sha256": "dac26e161c20bc7f82fe98db19893f723105f2fe75c2a2fba231fa72f9ab48eb"
+    },
+    {
+      "path": "native/libuv/src/win/tcp.c",
+      "bytes": 50164,
+      "sha256": "96693b1f92b8ee958e8d2e5a95f4fc35bd18e6af33d23093f0630a5a4d335ca8"
+    },
+    {
+      "path": "native/libuv/src/win/thread.c",
+      "bytes": 11749,
+      "sha256": "caf34557f2083347d030b5138e28a24d75aa4a1e524aa857819ace06532e30da"
+    },
+    {
+      "path": "native/libuv/src/win/tty.c",
+      "bytes": 77451,
+      "sha256": "793063eaed70971bb39193b73042e2bca03307d1ec5b7aefe60ed680491cbfd2"
+    },
+    {
+      "path": "native/libuv/src/win/udp.c",
+      "bytes": 34481,
+      "sha256": "b7b6cefdd527b6e350e3bc8f42894f35a5ac0a0c2e547265ad2bd486d718bd83"
+    },
+    {
+      "path": "native/libuv/src/win/util.c",
+      "bytes": 43411,
+      "sha256": "9be9dec6666974f28224145bbd6b85c86cd5483494070d7d09f315126469e173"
+    },
+    {
+      "path": "native/libuv/src/win/winapi.c",
+      "bytes": 5218,
+      "sha256": "58e76a253b541ca4c69ed7fbf9fec1fc1751dacecdb265be9af30b7222387459"
+    },
+    {
+      "path": "native/libuv/src/win/winapi.h",
+      "bytes": 128350,
+      "sha256": "dfeccdb914ec54e3b667b4c147fd7d99994636888948d6a4845d17c518a8595a"
+    },
+    {
+      "path": "native/libuv/src/win/winsock.c",
+      "bytes": 15726,
+      "sha256": "f9621966b332d29926ac6471b0aa08ef4f46be0b58cde852155592dc4de88590"
+    },
+    {
+      "path": "native/libuv/src/win/winsock.h",
+      "bytes": 6579,
+      "sha256": "cb6cf552ffbf40034ea268ca77e94acb4133dae9a1f0677aed9e64edd1298050"
+    },
+    {
+      "path": "native/libuv/uv-ftlc-compat.h",
+      "bytes": 1600,
+      "sha256": "c3b6399643b587309024ac29505eaee46282c10132fb6b8b3988f0015eb0db23"
+    },
+    {
+      "path": "native/libuv/uv-ftlc-recipe.json",
+      "bytes": 1811,
+      "sha256": "a175d117a193e51bf5430a2aef718b530ec4706edbd024dce52312310490d698"
+    },
+    {
+      "path": "native/libuv/uv_tcp_control.c",
+      "bytes": 2580,
+      "sha256": "b452d4ee6555fac907e8d78e8b3d7f9684f906818c6d89291d85090444bd755a"
+    },
+    {
+      "path": "sdk/goose.h",
+      "bytes": 1498,
+      "sha256": "51234daf2f8fb52d4a18158175ed517ab5bfeeb5473c5448babf19f94ffbeccf"
+    }
+  ]
+}

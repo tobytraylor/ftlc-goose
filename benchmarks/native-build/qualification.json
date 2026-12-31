@@ -1,0 +1,37 @@
+{
+  "reportPath": "benchmarks/native-build/runs/20261229T070200.207206Z/report-finalized.json",
+  "reportSha256": "e20bb3939c795e74c39079c769d9a017556765b4d672d1eaea6bf54fb6ac39ed",
+  "status": "passed",
+  "originalFailedReportSha256": "55c134eb31678c19338491d119227a9d74f24641c66e1dc2d86e0648807b3547",
+  "compilerSha256": {
+    "goose": "b51230e0e4f0a6d6e98f5c1d379ad15ea335d16cb36f9595b91e553d4c9f4330",
+    "gandr": "933fe1059ff8a774155c8ab9f8c376b8b66406dbf5fb149583bb504ac913b12c"
+  },
+  "sourceFiles": [
+    {
+      "path": "compiler_api.h",
+      "sha256": "6f1a55fe2375ea1443a993005235ae1e9d941b7162eb8da3a3fe94083e40e525"
+    },
+    {
+      "path": "compiler_api.cpp",
+      "sha256": "21215e08db19f014060d9ed66012b5499cd50642a2882b5e59e5222034f90f36"
+    },
+    {
+      "path": "backend/src/driver/main.cpp",
+      "sha256": "2082e1fc1b3f299ae722c123324c0aab8b4d2ab8e2a124e3ff3b6e70a3185181"
+    },
+    {
+      "path": "extensions/gandr/extension.cpp",
+      "sha256": "7799d421e057ebdc36253abd0f7727afccfdff8d3d39c23bb612c3661b7449ba"
+    },
+    {
+      "path": "benchmarks/native-build/run.py",
+      "sha256": "2ad7af2d9a5e0f15a67e2701d1fdbddbf1f6e363f5e665c77ffbbcf7faeccc6d"
+    }
+  ],
+  "resourceId": "4320a6bd929bf0ed2a8a96a0ed1a41399ef5d30df98e4b1c82f3427828cd553b",
+  "retainedCompilers": {
+    "goose": "benchmarks/native-build/runs/20261229T070200.207206Z/compilers/goose",
+    "gandr": "benchmarks/native-build/runs/20261229T070200.207206Z/compilers/gandr"
+  }
+}

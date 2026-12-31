@@ -1,0 +1,19 @@
+#pragma once
+namespace goose {
+inline const char *blessed_table = R"GSBL(# The blessed packages (docs/design/packages.md, section 4.5): what a naked `import
+# name;` of these names resolves to when neither a file of the importing
+# package nor a package the root declared has that name. Read by the
+# compiler (embedded at its build) and by cmake/package.cmake, which builds
+# the ones GOOSE_BUILTIN_LIBS names into the compiler.
+#
+# import-name  package  source                ref
+#   A source is a path relative to this tree (while a package lives in it),
+#   or a git repository as a root file would write it, with its ref after @.
+#   Pin commits for reproducible builds; gfx, audio and ui share one revision.
+physics        physics  github.com/aardappel/goose_physics  805ad8698593e2f7fb05d7b3f62d8cf75b6e435f
+gfx            gfx      github.com/aardappel/goose_gfx      v5
+audio          gfx      github.com/aardappel/goose_gfx      v5
+ui             gfx      github.com/aardappel/goose_gfx      v5
+)GSBL";
+inline const BuiltinPackage builtin_packages[] = {{nullptr,nullptr,nullptr,nullptr}};
+}
