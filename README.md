@@ -7,6 +7,11 @@ This repository is a source-readiness checkpoint for the standalone pipeline.
 A Gandr native-server extension now passes a focused proof; this is not a
 production toolchain replacement.
 
+FTLC-Goose was developed as part of building [Gandr](https://github.com/tobytraylor/gandr),
+specifically its experimental Gandr → Goose → C → FTLC native compiler pipeline.
+The reusable Goose/FTLC stages live here, while the
+[Gandr extension](extensions/gandr/README.md) builds on them.
+
 ## Use
 
     ./optimized/ftlc-goose build fixtures/valid.goose -o /tmp/ftlc-goose-example
